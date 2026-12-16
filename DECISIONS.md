@@ -40,3 +40,8 @@ Nenhuma integração foi conectada. Antes de cada uma, registrar aqui: existênc
 
 ## D-009 — Local do projeto no Windows (2026-12-16)
 O usuário quer o projeto em **D:**. Caminho padrão: `D:\digital-business`. A sessão de criação rodou num contêiner na nuvem sem acesso ao PC; o projeto é transferido via repositório Git (ou .zip) e clonado em `D:\`. Repositório privado: `correabruno1/digital-business`, branch `main`.
+
+## D-010 — Nicho escolhido: Finanças domésticas / sair das dívidas (2026-12-16)
+**Contexto:** `/discover-niches` pontuou 13 nichos; top 3 empatado tecnicamente (7,45 / 7,30 / 7,20, confiança média). Revisão sem bloqueantes.
+**Decisão do usuário:** Finanças domésticas / sair das dívidas (maior nota, demanda mais documentada — Serasa 84,6 mi inadimplentes out/2026 — e produto próprio simples: planilha/planner).
+**Consequência:** Ciclo 2 liberado. Próximo: affiliate-scout. Riscos a observar: diferenciação baixa (nota 3) e regras de publicidade financeira; sem promessas de "sair das dívidas rápido". Concursos e MEI ficam como alternativas se a validação falhar.
