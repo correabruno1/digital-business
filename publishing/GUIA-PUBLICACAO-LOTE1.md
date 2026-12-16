@@ -27,12 +27,13 @@ Os vídeos são cartões com o texto na tela, sincronizados com o roteiro de cad
 - Trilha: só a biblioteca do próprio app (comercial/livre). Nunca música protegida.
 
 ## 3. Links de afiliado
-Formato: `https://www.amazon.com.br/dp/<ASIN>?tag=<SEU-ID-DE-RASTREAMENTO>`
-| Livro | ASIN | TikTok | YouTube |
-|---|---|---|---|
-| Me Poupe! | 6555640782 | `?tag=<ID-tiktok>` | `?tag=<ID-youtube>` |
-| Casais Inteligentes Enriquecem Juntos | 8543101433 | `?tag=<ID-tiktok>` | `?tag=<ID-youtube>` |
-Crie **um ID de rastreamento por canal** em Associados → Gerenciar IDs de rastreamento. Assim os relatórios mostram qual canal vendeu. Depois, os links prontos ficam em `data/affiliate-offers/links.csv`.
+| Livro | TikTok (`achadinhostt-20`) | YouTube (`achadinhosyt-20`) |
+|---|---|---|
+| Me Poupe! | https://www.amazon.com.br/dp/6555640782?tag=achadinhostt-20 | https://www.amazon.com.br/dp/6555640782?tag=achadinhosyt-20 |
+| Casais Inteligentes Enriquecem Juntos | https://www.amazon.com.br/dp/8543101433?tag=achadinhostt-20 | https://www.amazon.com.br/dp/8543101433?tag=achadinhosyt-20 |
+
+O ID `vitrin3inteli-20` fica reservado (padrão da conta) para Instagram/Pinterest ou para uma página de links futura. Não use nos canais acima, para não misturar a medição. Fonte da verdade: `data/affiliate-offers/links.csv`.
+**Antes de publicar:** abra cada link uma vez no navegador e confira se cai no livro certo.
 
 **Regra que importa:** a conta de Associado precisa de **3 vendas qualificadas em até 180 dias** após a inscrição, ou é encerrada. Fonte: amazon.com.br/b?node=104007590011 (FAQ Creator University, acesso 2026-12-16).
 

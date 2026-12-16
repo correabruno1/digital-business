@@ -8,7 +8,7 @@
 |---|---|
 | 0. Infraestrutura, agentes, permissões | ✅ Concluída |
 | 1. Descoberta de nichos (Ciclo 1) | ✅ Concluída — nicho escolhido |
-| 2. Validação (oferta afiliada + 10 conteúdos teste) | 🟡 Marca + 4 vídeos prontos (TikTok/YouTube) — aguardando IDs de rastreamento e publicação |
+| 2. Validação (oferta afiliada + 10 conteúdos teste) | 🟡 Marca + 4 vídeos prontos (TikTok/YouTube) — links prontos — aguardando publicação |
 | 3. Produção (produto próprio + página + 15–20 peças) | ⏸ Bloqueada |
 | 4. Otimização + automação agendada | ⏸ Bloqueada |
 
@@ -25,7 +25,7 @@
 R$ 0,00 (nenhuma venda registrada). Meta: R$ 2.000/mês.
 
 ## Próxima ação
-Usuário: seguir `publishing/GUIA-PUBLICACAO-LOTE1.md` — (1) TikTok conta comercial + foto/bio; YouTube foto/banner/descrição; (2) criar 2 IDs de rastreamento (TikTok e YouTube) e informar ao orquestrador para gerar `data/affiliate-offers/links.csv`; (3) narrar e publicar na ordem do guia; (4) registrar URLs e, após 7 dias, métricas.
+Usuário: seguir `publishing/GUIA-PUBLICACAO-LOTE1.md` — (1) TikTok conta comercial + foto/bio; YouTube foto/banner/descrição; (2) ✅ links gerados em `data/affiliate-offers/links.csv` (TikTok achadinhostt-20, YouTube achadinhosyt-20) — testar cada link no navegador; (3) narrar e publicar na ordem do guia; (4) registrar URLs e, após 7 dias, métricas.
 
 ## Histórico
 - 2026-12-16 — Estrutura criada; 7 agentes; skill `discover-niches`; permissões; briefing da 1ª pesquisa. Testes de validação executados (ver README › Testes).
@@ -36,3 +36,4 @@ Usuário: seguir `publishing/GUIA-PUBLICACAO-LOTE1.md` — (1) TikTok conta come
 - 2026-12-16 — `/create-content`: 10 rascunhos em `publishing/drafts/`; revisão sem bloqueantes, ajustes em 6 peças aplicados em 1 retrabalho (`reports/daily/2026-12-16-revisao-conteudos-lote1.md`). Criada planilha `data/analytics/content-metrics.csv`.
 - 2026-12-16 — Usuário aprovou as peças 01–08 (D-012); movidas para `publishing/approved/`.
 - 2026-12-16 — Marca Vitrin3 Inteligente: kit visual, 4 vídeos (01, 02, 04, 05), guia de publicação, declaração da Amazon nas legendas (D-013). Instagram e Pinterest (03, 06, 07, 08) aguardam criação das contas.
+- 2026-12-16 — IDs de rastreamento recebidos: TikTok `achadinhostt-20`, YouTube `achadinhosyt-20`, reserva `vitrin3inteli-20`. 4 links gerados.
