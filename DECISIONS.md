@@ -60,3 +60,7 @@ O usuário quer o projeto em **D:**. Caminho padrão: `D:\digital-business`. A s
 - **Links:** TikTok exige conta comercial (gratuita) ou 1.000 seguidores para link na bio. Nos Shorts, links na descrição e nos comentários não são clicáveis: usar os links do perfil do canal. Um ID de rastreamento da Amazon por canal. Amazon Associados exige 3 vendas qualificadas em 180 dias.
 - **Vídeo:** cartões de texto 1080×1920 gerados por `scripts/render_cards.py` (Pillow + FFmpeg, gratuitos) a partir de `workspace/scripts/videos-*.json`. Narração gravada pelo usuário no editor do app. Vídeos pequenos (<1 MB) são versionados em `publishing/approved/video/`.
 - **Acesso:** a sessão na nuvem não consegue controlar o PC Windows do usuário (recurso indisponível para a conta). Credenciais de redes sociais e da Amazon **não** são fornecidas ao Claude; publicação e cadastros seguem manuais até haver integração oficial por API/OAuth (D-008).
+
+## D-014 — Lote 2 (peças 11–20) aprovado (2026-12-16)
+**Decisão do usuário:** aprovar as peças 11–20 (TikTok/Shorts). Roteiros e vídeos movidos para `publishing/approved/` e `publishing/approved/video/`.
+**Condições:** as mesmas de D-012 — publicação manual, links de `data/affiliate-offers/links.csv` pelo canal, mover para `published/` com URL e registrar métricas.

@@ -2,7 +2,7 @@ canal: youtube-shorts
 formato: video-curto
 oferta: sem-oferta
 link: nenhum (sem-oferta)
-status: draft
+status: approved
 
 # Peça 14 — Reserva de emergência começando com pouco
 

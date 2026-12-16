@@ -2,7 +2,7 @@ canal: tiktok
 formato: video-curto
 oferta: sem-oferta
 link: nenhum (sem-oferta)
-status: draft
+status: approved
 
 # Peça 11 — Regra das 48 horas antes de comprar por impulso
 

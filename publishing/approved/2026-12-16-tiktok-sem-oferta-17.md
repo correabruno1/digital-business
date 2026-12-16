@@ -2,7 +2,7 @@ canal: tiktok
 formato: video-curto
 oferta: sem-oferta
 link: nenhum (sem-oferta)
-status: draft
+status: approved
 
 # Peça 17 — O que perguntar ao credor antes de fechar uma negociação
 

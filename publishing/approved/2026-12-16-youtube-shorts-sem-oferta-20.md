@@ -2,7 +2,7 @@ canal: youtube-shorts
 formato: video-curto
 oferta: sem-oferta
 link: nenhum (sem-oferta)
-status: draft
+status: approved
 
 # Peça 20 — Checklist de virada de mês em 5 minutos
 
