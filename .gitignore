@@ -1,0 +1,19 @@
+# Segredos — nunca versionar
+.env
+.env.local
+secrets/
+
+# Configurações locais do Claude Code (por máquina)
+.claude/settings.local.json
+
+# Mídia pesada gerada (vídeos/áudios ficam só no disco + backup)
+workspace/media/**
+!workspace/media/.gitkeep
+
+# Logs de execução
+logs/*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini

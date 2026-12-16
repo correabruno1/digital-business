@@ -1,0 +1,42 @@
+# Decisões técnicas e de negócio
+
+Formato: contexto → decisão → consequência. Novas decisões no fim.
+
+## D-001 — Orquestrador = sessão principal (2026-12-16)
+**Contexto:** subagentes do Claude Code são iniciados pela sessão principal e não chamam outros subagentes.
+**Decisão:** a sessão principal (regras em `CLAUDE.md`) é o orquestrador; os 7 especialistas são subagentes em `.claude/agents/`.
+**Consequência:** toda cadeia (pesquisa → revisão) é coordenada pela sessão principal, em sequência.
+
+## D-002 — Fronteiras entre agentes para evitar sobreposição (2026-12-16)
+Sobreposições encontradas na arquitetura original e como foram resolvidas:
+- *Market Researcher × Affiliate Scout*: o researcher só registra **se existem** ofertas afiliadas (sinal para a nota). A análise de comissão, regras e reputação é do scout, e só depois de o nicho ser aprovado.
+- *Copywriter × Content Factory*: o copywriter produz oferta, página de vendas e um **brief de mensagem**; o content-factory só transforma o brief em peças por canal. Legendas são do content-factory.
+- *Quality Reviewer*: só dá parecer; não corrige. Quem criou corrige.
+- *Growth Analyst*: só números reais de arquivos; sem web.
+
+## D-003 — Permissões em duas camadas (2026-12-16)
+- `tools:` de cada agente limita **quais ferramentas** ele usa (ex.: só 3 agentes acessam a web; nenhum tem Bash).
+- `.claude/settings.json` limita **onde** se escreve: escrita livre em `workspace/`, `data/`, `reports/`, `logs/`, `publishing/drafts/`; pede confirmação para `publishing/approved|published`, `CLAUDE.md` e `.claude/`; bloqueia `.env`, `rm`, `curl`, `wget`, `git push --force`, `git reset --hard`, `git clean`.
+- **Limitação:** o Claude Code não restringe pastas por agente; a pasta de escrita de cada agente é regra de instrução, verificada pelo quality-reviewer. Se for preciso garantia técnica, criar hook `PreToolUse` na fase de publicação.
+
+## D-004 — Skills criadas sob demanda (2026-12-16)
+**Contexto:** a proposta listava 7 skills; só uma é usada no Ciclo 1. Skills escritas antes de existir nicho e oferta seriam genéricas e reescritas depois.
+**Decisão:** criar agora apenas `discover-niches`. As demais serão escritas no início da fase que as usa:
+- Ciclo 2: `research-affiliate-products`, `validate-offer`, `create-content`, `quality-check`.
+- Ciclo 3: `create-digital-product`.
+- Ciclo 4: `weekly-report`.
+
+## D-005 — Hook validate-publish e scripts .ps1 adiados (2026-12-16)
+Não há publicação automática, então o hook não tem o que validar; a proteção agora vem das regras de permissão (D-003). Scripts do Agendador de Tarefas do Windows (`run-daily.ps1`, `run-weekly.ps1`, `backup.ps1`) serão criados no Ciclo 4, quando houver rotina comprovada para agendar. Até lá, execução manual (ver README).
+
+## D-006 — Armazenamento em CSV/Markdown + Git (2026-12-16)
+Sem banco de dados. `data/*.csv` é a fonte da verdade; Git versiona tudo, exceto segredos, logs e mídia pesada. Google Sheets só se o usuário quiser visualizar (importação manual do CSV). Migrar para SQLite se passar de ~5 mil linhas ou houver consultas complexas.
+
+## D-007 — Modelos por agente (2026-12-16)
+`sonnet` para pesquisa, oferta, produto e revisão (precisam de raciocínio); `haiku` para content-factory e growth-analyst (tarefas mais mecânicas). Ajustar se a qualidade cair. Objetivo: preservar o limite do plano Claude Pro.
+
+## D-008 — Integrações externas: verificar antes de conectar (2026-12-16)
+Nenhuma integração foi conectada. Antes de cada uma, registrar aqui: existência de API oficial, custo, requisitos de conta, limites, aprovação/auditoria do app. Pendentes de verificação: YouTube Data API (upload), TikTok Content Posting API (apps não auditados publicam só em modo privado), Instagram Graph API (exige conta profissional), Pinterest API, Hotmart API, Kiwify API. Sem automação de navegador simulando login.
+
+## D-009 — Local do projeto no Windows (2026-12-16)
+O usuário quer o projeto em **D:**. Caminho padrão: `D:\digital-business`. A sessão de criação rodou num contêiner na nuvem sem acesso ao PC; o projeto é transferido via repositório Git (ou .zip) e clonado em `D:\`.
