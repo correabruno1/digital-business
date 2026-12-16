@@ -17,7 +17,7 @@ Texto na tela: "Contas atrasadas: por onde começar"
 - **0–3s** — Gancho (acima).
 - **3–12s** — "Primeiro, respire e liste todas as contas em atraso, com valor e data. Ter a lista na mão tira a sensação de caos."
 - **12–22s** — "Segundo, pague primeiro o essencial: moradia, alimentação, água, luz e o transporte para trabalhar. Sem isso, o resto fica ainda mais difícil."
-- **22–32s** — "Terceiro, para as outras dívidas, entre em contato com o credor e peça a negociação antes de qualquer coisa. Muitas vezes é possível rever prazo ou valor."
+- **22–32s** — "Terceiro, para as outras dívidas, entre em contato com o credor e peça a negociação antes de qualquer coisa. Em alguns casos pode ser possível rever prazo ou valor."
 - **32–40s** — "E um ponto importante: não contrate um novo crédito para pagar uma dívida antes de tentar negociar a que você já tem."
 - **40–42s** — "Organizar a ordem já alivia. Quer um passo de cada vez? Me conta nos comentários qual é a sua maior conta atrasada, sem valores."
 

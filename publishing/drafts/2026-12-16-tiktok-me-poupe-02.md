@@ -17,16 +17,17 @@ Texto na tela: "3 ideias pra começar do zero"
 
 ## Roteiro falado (total ~40s)
 - **0–3s** — Gancho (acima).
-- **3–12s** — "Ideia 1: separe o dinheiro assim que ele entrar. Mesmo que sejam poucos reais, transfira uma parte para uma conta separada no dia do pagamento. O que não está na conta do dia a dia não some tão fácil."
+- **3–12s** — "Ideia 1: separe o dinheiro assim que ele entrar. Mesmo que sejam poucos reais, transfira uma parte para uma conta separada no dia do pagamento. O que não está na conta do dia a dia não some tão fácil. Isso não é recomendação de investimento."
 - **12–24s** — "Ideia 2: dê nome para cada gasto fixo. Aluguel, luz, internet, transporte. Quando cada conta tem nome e data, você deixa de ser pego de surpresa."
 - **24–34s** — "Ideia 3: revise uma vez por semana, por 10 minutos. Não precisa ser perfeito. O objetivo é perceber onde o dinheiro está indo antes que o mês acabe."
-- **34–40s** — "Se você quer aprofundar, o livro Me Poupe!, da Nathalia Arcuri, é um bom caminho para começar. Link na bio."
+- **34–40s** — "Se você quer aprofundar, o livro Me Poupe!, da Nathalia Arcuri, é um bom caminho para começar. Publi: link de afiliado, posso receber comissão. Link na bio."
 
 ## Texto na tela
 1. "1. Separe assim que o dinheiro entrar"
 2. "2. Dê nome e data a cada conta fixa"
 3. "3. Revise 10 min por semana"
 4. "Me Poupe!, Nathalia Arcuri: aprofundamento, não milagre"
+5. "Link de afiliado — posso receber comissão · #publi"
 
 ## CTA
 "Qual dessas você vai testar esta semana? Comenta aqui. Link do livro na bio."

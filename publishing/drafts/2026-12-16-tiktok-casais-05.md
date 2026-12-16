@@ -12,21 +12,22 @@ status: draft
 **Áudio:** voz original + trilha livre de direitos.
 
 ## Gancho (0–3s)
-Falado: "Toda briga de casal sobre contas começa com a mesma frase. Vou te mostrar outra forma de começar."
+Falado: "Uma frase comum pode abrir uma briga sobre contas. Vou te mostrar outra forma de começar."
 Texto na tela: "Dinheiro a dois, sem briga"
 
 ## Roteiro falado (total ~40s)
 - **0–3s** — Gancho (acima).
-- **3–12s** — "A frase que costuma começar a briga é 'você gasta demais'. Ela julga, e quem ouve se defende. Tente trocar o foco: 'como a gente pode organizar as contas juntos?'"
+- **3–12s** — "Uma frase que pode começar a briga é 'você gasta demais'. Ela julga, e quem ouve se defende. Tente trocar o foco: 'como a gente pode organizar as contas juntos?'"
 - **12–24s** — "Escolha um horário tranquilo, sem cobrança no meio da semana. Não é hora de discutir uma compra específica, é hora de olhar o mês como equipe."
 - **24–34s** — "Falem sobre três coisas: o que é fixo, o que é variável e uma meta em comum, mesmo que pequena. Cada um fala sem interromper."
-- **34–40s** — "Se quiserem aprofundar, o livro Casais Inteligentes Enriquecem Juntos, do Gustavo Cerbasi, traz ideias sobre dinheiro em casal. Link na bio."
+- **34–40s** — "Se quiserem aprofundar, o livro Casais Inteligentes Enriquecem Juntos, do Gustavo Cerbasi, traz ideias sobre dinheiro em casal. Publi: link de afiliado, posso receber comissão. Link na bio."
 
 ## Texto na tela
 1. "Troque 'você gasta demais' por 'como a gente organiza?'"
 2. "Horário tranquilo, sem cobrança"
 3. "Fixo / Variável / Uma meta em comum"
 4. "Casais Inteligentes Enriquecem Juntos: aprofundamento"
+5. "Link de afiliado — posso receber comissão · #publi"
 
 ## CTA
 "Marque quem precisa ter essa conversa. Link do livro na bio."

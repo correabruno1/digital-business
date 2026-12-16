@@ -22,13 +22,14 @@ Texto na tela: "Planilha sozinha não resolve"
 - **3–12s** — "Muita gente acha que o problema é a ferramenta. Troca o app, cria uma planilha bonita, e na terceira semana para de preencher. O problema raramente é a planilha."
 - **12–24s** — "O que sustenta a organização é o hábito: um horário fixo para revisar, uma regra simples para cada tipo de gasto e a decisão de olhar o número mesmo quando ele não agrada."
 - **24–34s** — "Comece pequeno: uma revisão por semana, por 10 minutos. Só depois ajuste a ferramenta, se ela estiver atrapalhando."
-- **34–42s** — "Se você prefere um método com etapas guiadas, existe o Curso Equilíbrio Financeiro, do Gustavo Cerbasi. É uma opção de aprofundamento, não uma garantia de resultado. Link na descrição."
+- **34–42s** — "Se você prefere um método guiado de organização financeira, existe o Curso Equilíbrio Financeiro, do Gustavo Cerbasi. Confira o conteúdo na página oficial antes de decidir. É uma opção de aprofundamento, não uma garantia de resultado. Publi: link de afiliado, posso receber comissão. Link na descrição."
 
 ## Texto na tela
 1. "O problema raramente é a planilha"
 2. "Hábito: horário fixo + revisão semanal"
 3. "Comece com 10 min por semana"
-4. "Curso Equilíbrio Financeiro: opção guiada, não garantia"
+4. "Curso Equilíbrio Financeiro: método guiado, confira na página oficial"
+5. "Link de afiliado — posso receber comissão · #publi"
 
 ## CTA
 "Se quiser um passo a passo, veja o link na descrição. Comenta qual ferramenta você já tentou."

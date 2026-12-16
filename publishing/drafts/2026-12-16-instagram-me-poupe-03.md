@@ -9,10 +9,10 @@ status: draft
 # Peça 03 — Checklist "começar do zero" (7 slides)
 
 ## Slide 1 (capa)
-"Começar do zero com o seu dinheiro: checklist em 7 passos"
+"Começar do zero com o seu dinheiro: checklist em 6 passos"
 
 ## Slide 2
-"1. Liste todas as entradas do mês. Salário, renda extra se houver, benefícios. Sem estimar: some o que realmente entrou."
+"1. Liste todas as entradas do mês. Salário, outras entradas, se houver, benefícios. Sem estimar: some o que realmente entrou."
 
 ## Slide 3
 "2. Liste todas as saídas fixas. Moradia, contas, mercado, transporte, parcelas. Anote o valor e o dia do vencimento."
@@ -24,13 +24,11 @@ status: draft
 "4. Separe o essencial do que é escolha. Assim você sabe o que pode ajustar sem perder o básico."
 
 ## Slide 6
-"5. Reserve uma parte do dinheiro assim que ele entrar, mesmo que pequena. Consistência vale mais do que valor."
+"5. Reserve uma parte do dinheiro assim que ele entrar, mesmo que pequena. Consistência vale mais do que valor. Isso não é recomendação de investimento.
+6. Revise uma vez por semana. 10 minutos bastam para ver para onde o dinheiro está indo."
 
-## Slide 7
-"6. Revise uma vez por semana. 10 minutos bastam para ver para onde o dinheiro está indo."
-
-## Slide 8 (fechamento)
-"Para aprofundar: o livro Me Poupe!, de Nathalia Arcuri. Um caminho de estudo, não uma solução pronta. Salve este post e comece pelo passo 1."
+## Slide 7 (fechamento)
+"Para aprofundar: o livro Me Poupe!, de Nathalia Arcuri. Um caminho de estudo, não uma solução pronta. Salve este post e comece pelo passo 1. Link de afiliado — posso receber comissão. #publi"
 
 ## Legenda
 Começar do zero é mais simples do que parece: entradas, saídas, gastos variáveis, essencial versus escolha, uma reserva pequena e revisão semanal. Salve o checklist e faça o passo 1 hoje.

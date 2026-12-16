@@ -21,20 +21,21 @@ Texto na tela: "3 erros comuns ao se organizar"
 - **0–3s** — Gancho (acima).
 - **3–12s** — "Erro 1: querer cortar tudo de uma vez. Quando o corte é radical demais, a pessoa desiste e volta ao padrão antigo."
 - **12–22s** — "Erro 2: não ter uma data fixa para revisar. Sem horário marcado, a organização vira algo para fazer 'depois'."
-- **22–32s** — "Erro 3: ignorar as dívidas e esperar que sumam. Negociar cedo costuma ser mais fácil do que negociar tarde."
-- **32–40s** — "Um método guiado ajuda justamente nisso: etapas, ordem e um ritmo para não desistir. O Curso Equilíbrio Financeiro, do Gustavo Cerbasi, é uma opção para quem quer esse caminho. Link no perfil."
+- **22–32s** — "Erro 3: ignorar as dívidas e esperar que sumam. Negociar cedo pode abrir mais opções; vale consultar o credor sobre as condições."
+- **32–40s** — "Um método guiado pode ajudar nisso, por ter uma ordem definida. O Curso Equilíbrio Financeiro, do Gustavo Cerbasi, é um curso com método guiado de organização financeira; confira o conteúdo na página oficial. Publi: link de afiliado, posso receber comissão. Link no perfil."
 
 ## Texto na tela
 1. "1. Cortar tudo de uma vez"
 2. "2. Não marcar a revisão"
 3. "3. Esperar a dívida sumir"
 4. "Método guiado: opção de aprofundamento, não garantia"
+5. "Link de afiliado — posso receber comissão · #publi"
 
 ## CTA
 "Qual desses erros você já cometeu? Comenta aqui. Link do curso no perfil."
 
 ## Legenda
-Três erros comuns ao tentar se organizar: cortar tudo de uma vez, não marcar a revisão e esperar a dívida sumir. Um método guiado ajuda a manter o ritmo. Para aprofundar, o Curso Equilíbrio Financeiro, de Gustavo Cerbasi. Link de afiliado — posso receber comissão. #publi
+Três erros comuns ao tentar se organizar: cortar tudo de uma vez, não marcar a revisão e esperar a dívida sumir. Um método guiado pode ajudar a manter o ritmo. Para aprofundar, o Curso Equilíbrio Financeiro, de Gustavo Cerbasi. Link de afiliado — posso receber comissão. #publi
 
 ## Hashtags
 #publi #financaspessoais #educacaofinanceira #organizacaofinanceira
