@@ -54,3 +54,9 @@ O usuário quer o projeto em **D:**. Caminho padrão: `D:\digital-business`. A s
 ## D-012 — Peças 01–08 aprovadas para publicação (2026-12-16)
 **Decisão do usuário:** aprovar as peças 01–08 do lote 1 (Ciclo 2). Movidas para `publishing/approved/` com `status: approved`.
 **Condições:** publicação manual pelo usuário, após substituir `{{LINK_AFILIADO}}` pelos links reais (um ID de rastreamento por canal). Peças 09–10 permanecem em `drafts/` até a confirmação da turma aberta do curso. Após publicar, mover para `publishing/published/` com a URL do post e registrar métricas em `data/analytics/content-metrics.csv`.
+
+## D-013 — Marca, canais, links e produção de vídeo (2026-12-16)
+- **Marca:** Vitrin3 Inteligente (TikTok `@vitrin3inteligente`, YouTube `@Vitrin3Inteligente`). Paleta: verde-escuro #0F3D3E, menta #3DDC97, creme #F7F3E9, dourado #FFC857 (avisos); fonte Inter. Kit em `workspace/brand/`.
+- **Links:** TikTok exige conta comercial (gratuita) ou 1.000 seguidores para link na bio. Nos Shorts, links na descrição e nos comentários não são clicáveis: usar os links do perfil do canal. Um ID de rastreamento da Amazon por canal. Amazon Associados exige 3 vendas qualificadas em 180 dias.
+- **Vídeo:** cartões de texto 1080×1920 gerados por `scripts/render_cards.py` (Pillow + FFmpeg, gratuitos) a partir de `workspace/scripts/videos-*.json`. Narração gravada pelo usuário no editor do app. Vídeos pequenos (<1 MB) são versionados em `publishing/approved/video/`.
+- **Acesso:** a sessão na nuvem não consegue controlar o PC Windows do usuário (recurso indisponível para a conta). Credenciais de redes sociais e da Amazon **não** são fornecidas ao Claude; publicação e cadastros seguem manuais até haver integração oficial por API/OAuth (D-008).

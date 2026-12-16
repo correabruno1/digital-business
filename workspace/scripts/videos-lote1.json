@@ -1,0 +1,32 @@
+[
+  {"id": "01-tiktok-para-onde-foi-meu-salario", "cards": [
+    {"dur": 3, "title": "Pra onde foi meu salário?", "size": 104},
+    {"dur": 9, "title": "Pequenos gastos somem da memória", "sub": "e no fim do mês a conta não fecha"},
+    {"dur": 13, "badge": "7", "title": "Dia 1 a 7: anote TUDO", "sub": "café, aplicativo, delivery, taxa — e some no fim do dia"},
+    {"dur": 9, "title": "Essencial\nAjustável\nEscolha", "sub": "separe os gastos nesses 3 grupos"},
+    {"dur": 6, "title": "Você não precisa cortar tudo. Precisa enxergar."},
+    {"dur": 3, "title": "Salva e faz o desafio de 7 dias", "sub": "conta qual grupo mais pesou"}
+  ]},
+  {"id": "02-tiktok-3-ideias-me-poupe", "cards": [
+    {"dur": 3, "title": "3 ideias pra começar do zero", "size": 100, "sub": "sem planilha complicada"},
+    {"dur": 9, "badge": "1", "title": "Separe assim que o dinheiro entrar", "sub": "mesmo que sejam poucos reais", "note": "Isso não é recomendação de investimento."},
+    {"dur": 12, "badge": "2", "title": "Dê nome e data a cada conta fixa", "sub": "aluguel, luz, internet, transporte"},
+    {"dur": 10, "badge": "3", "title": "Revise 10 min por semana", "sub": "não precisa ser perfeito"},
+    {"dur": 6, "title": "Me Poupe!, de Nathalia Arcuri", "sub": "para aprofundar · link na bio", "note": "Link de afiliado — posso receber comissão · #publi"}
+  ]},
+  {"id": "05-tiktok-dinheiro-a-dois-casais", "cards": [
+    {"dur": 3, "title": "Dinheiro a dois, sem briga", "size": 100},
+    {"dur": 9, "title": "Troque “você gasta demais”", "sub": "por “como a gente organiza as contas juntos?”"},
+    {"dur": 12, "title": "Horário tranquilo, sem cobrança", "sub": "olhem o mês como equipe"},
+    {"dur": 10, "title": "Fixo\nVariável\nUma meta em comum", "sub": "cada um fala sem interromper"},
+    {"dur": 6, "title": "Casais Inteligentes Enriquecem Juntos", "size": 76, "sub": "Gustavo Cerbasi · para aprofundar · link na bio", "note": "Link de afiliado — posso receber comissão · #publi"}
+  ]},
+  {"id": "04-shorts-contas-atrasadas", "cards": [
+    {"dur": 3, "title": "Contas atrasadas: por onde começar?", "size": 96},
+    {"dur": 9, "badge": "1", "title": "Liste tudo: valor e data", "sub": "ter a lista na mão tira a sensação de caos"},
+    {"dur": 10, "badge": "2", "title": "Essencial primeiro", "sub": "moradia, alimentação, água, luz e transporte para trabalhar"},
+    {"dur": 10, "badge": "3", "title": "Negocie antes de qualquer coisa", "sub": "fale com o credor e peça revisão de prazo ou valor"},
+    {"dur": 8, "title": "Não pegue crédito novo para pagar dívida sem negociar antes", "size": 72, "style": "aviso"},
+    {"dur": 3, "title": "Qual é sua maior conta atrasada?", "sub": "comente — sem valores"}
+  ]}
+]

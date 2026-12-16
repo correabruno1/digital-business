@@ -33,7 +33,7 @@ Texto na tela: "Dinheiro a dois, sem briga"
 "Marque quem precisa ter essa conversa. Link do livro na bio."
 
 ## Legenda
-Dinheiro a dois sem briga: troque a acusação por uma conversa de equipe, escolha um horário tranquilo e falem sobre fixo, variável e uma meta em comum. Para aprofundar, o livro Casais Inteligentes Enriquecem Juntos, de Gustavo Cerbasi. Link de afiliado — posso receber comissão. #publi
+Dinheiro a dois sem briga: troque a acusação por uma conversa de equipe, escolha um horário tranquilo e falem sobre fixo, variável e uma meta em comum. Para aprofundar, o livro Casais Inteligentes Enriquecem Juntos, de Gustavo Cerbasi. Link de afiliado — posso receber comissão. #publi Como Associado da Amazon, eu ganho com compras qualificadas.
 
 ## Hashtags
 #publi #relacionamento #financaspessoais #casal #educacaofinanceira

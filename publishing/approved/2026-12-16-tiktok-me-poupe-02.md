@@ -33,7 +33,7 @@ Texto na tela: "3 ideias pra começar do zero"
 "Qual dessas você vai testar esta semana? Comenta aqui. Link do livro na bio."
 
 ## Legenda
-3 ideias práticas para quem nunca organizou o dinheiro: separar assim que ele entra, nomear as contas fixas e revisar por 10 minutos toda semana. Para aprofundar, o livro Me Poupe!, de Nathalia Arcuri, é uma opção. Link de afiliado — posso receber comissão. #publi
+3 ideias práticas para quem nunca organizou o dinheiro: separar assim que ele entra, nomear as contas fixas e revisar por 10 minutos toda semana. Para aprofundar, o livro Me Poupe!, de Nathalia Arcuri, é uma opção. Link de afiliado — posso receber comissão. #publi Como Associado da Amazon, eu ganho com compras qualificadas.
 
 ## Hashtags
 #publi #financaspessoais #educacaofinanceira #organizacaofinanceira

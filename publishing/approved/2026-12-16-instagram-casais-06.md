@@ -34,7 +34,7 @@ Prós: visão única das contas da casa. Contras: exige combinar bem o valor e o
 
 ## Legenda
 Três formas de dividir as contas no casal: proporcional, igual e pote comum. Cada uma tem prós e contras, e dá para combinar. O melhor método é o que os dois conseguem manter.
-Para aprofundar, o livro Casais Inteligentes Enriquecem Juntos, de Gustavo Cerbasi. Link de afiliado — posso receber comissão. #publi
+Para aprofundar, o livro Casais Inteligentes Enriquecem Juntos, de Gustavo Cerbasi. Link de afiliado — posso receber comissão. #publi Como Associado da Amazon, eu ganho com compras qualificadas.
 
 ## Hashtags
 #publi #casal #financaspessoais #educacaofinanceira #relacionamento

@@ -32,7 +32,7 @@ status: approved
 
 ## Legenda
 Começar do zero é mais simples do que parece: entradas, saídas, gastos variáveis, essencial versus escolha, uma reserva pequena e revisão semanal. Salve o checklist e faça o passo 1 hoje.
-Para aprofundar, o livro Me Poupe!, de Nathalia Arcuri, é uma opção. Link de afiliado — posso receber comissão. #publi
+Para aprofundar, o livro Me Poupe!, de Nathalia Arcuri, é uma opção. Link de afiliado — posso receber comissão. #publi Como Associado da Amazon, eu ganho com compras qualificadas.
 
 ## Hashtags
 #publi #financaspessoais #organizacaofinanceira #educacaofinanceira #orcamentodomestico
