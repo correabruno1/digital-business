@@ -52,5 +52,6 @@ Economia de uso (plano Claude Pro):
 
 ## Skills disponíveis
 - `/discover-niches` — Ciclo 1: pesquisa e ranking de ≥10 nichos.
+- `/create-content` — Ciclos 2–3: lote de peças a partir de um brief, com revisão, em `publishing/drafts/`.
 
-Outras skills (validate-offer, research-affiliate-products, create-digital-product, create-content, quality-check, weekly-report) serão criadas quando sua fase começar — ver `DECISIONS.md` (D-004).
+Outras skills (validate-offer, research-affiliate-products, create-digital-product, quality-check, weekly-report) serão criadas quando sua fase começar — ver `DECISIONS.md` (D-004).
