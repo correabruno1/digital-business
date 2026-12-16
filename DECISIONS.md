@@ -39,4 +39,4 @@ Sem banco de dados. `data/*.csv` é a fonte da verdade; Git versiona tudo, excet
 Nenhuma integração foi conectada. Antes de cada uma, registrar aqui: existência de API oficial, custo, requisitos de conta, limites, aprovação/auditoria do app. Pendentes de verificação: YouTube Data API (upload), TikTok Content Posting API (apps não auditados publicam só em modo privado), Instagram Graph API (exige conta profissional), Pinterest API, Hotmart API, Kiwify API. Sem automação de navegador simulando login.
 
 ## D-009 — Local do projeto no Windows (2026-12-16)
-O usuário quer o projeto em **D:**. Caminho padrão: `D:\digital-business`. A sessão de criação rodou num contêiner na nuvem sem acesso ao PC; o projeto é transferido via repositório Git (ou .zip) e clonado em `D:\`.
+O usuário quer o projeto em **D:**. Caminho padrão: `D:\digital-business`. A sessão de criação rodou num contêiner na nuvem sem acesso ao PC; o projeto é transferido via repositório Git (ou .zip) e clonado em `D:\`. Repositório privado: `correabruno1/digital-business`, branch `main`.

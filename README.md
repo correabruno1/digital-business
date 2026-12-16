@@ -8,7 +8,7 @@ Pré-requisitos: Git for Windows e Claude Code instalados.
 
 ```powershell
 cd D:\
-git clone <URL-DO-REPOSITORIO> digital-business
+git clone https://github.com/correabruno1/digital-business.git digital-business
 cd D:\digital-business
 claude
 ```
