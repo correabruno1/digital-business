@@ -14,7 +14,7 @@ Decisão: vender nas 3 plataformas (D-017). Cadastro feito pelo usuário. Os nom
 | Imagem horizontal (se pedir) | `.../entrega/capa-produto-1280x720.png` |
 | Arquivo de entrega | `.../entrega/Kit-Negocie-Sem-Golpe.zip` (PDF + 2 planilhas). Se a plataforma preferir arquivos separados: o PDF e os 2 `.xlsx` da mesma pasta |
 | Garantia | 7 dias |
-| E-mail de suporte | {{EMAIL_SUPORTE}} (falta definir) |
+| E-mail de suporte | vitrin3inteligente@gmail.com |
 | Descrição curta | `descricao-curta.md` (bloco "Descrição para a plataforma") |
 | Descrição longa / página | `pagina-vendas.md` |
 | Afiliados | **Deixar desligado por enquanto.** Ligar depois que houver as primeiras vendas e a gente definir a comissão. |

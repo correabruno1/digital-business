@@ -75,7 +75,7 @@ Pagamento único. Acesso ao guia em PDF, ao simulador e ao bônus.
 
 ## Garantia
 
-Garantia legal de 7 dias (direito de arrependimento, art. 49 do CDC), a contar da compra ou do recebimento do produto. Para pedir, use o canal indicado na plataforma ou escreva para {{EMAIL_SUPORTE}}.
+Garantia legal de 7 dias (direito de arrependimento, art. 49 do CDC), a contar da compra ou do recebimento do produto. Para pedir, use o canal indicado na plataforma ou escreva para vitrin3inteligente@gmail.com.
 
 ## Perguntas frequentes
 
@@ -101,7 +101,7 @@ Explica, de forma geral, como começar pelo canal do próprio credor e por plata
 Depende do credor e do seu caso. O kit não promete prazo.
 
 **Tem acompanhamento ou consultoria?**
-Não. É um material para você usar sozinho. Dúvidas sobre acesso: {{EMAIL_SUPORTE}}.
+Não. É um material para você usar sozinho. Dúvidas sobre acesso: vitrin3inteligente@gmail.com.
 
 **Posso revender ou compartilhar?**
 Não. O material é de uso pessoal.

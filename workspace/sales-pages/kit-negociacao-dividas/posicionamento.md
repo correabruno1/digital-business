@@ -54,6 +54,6 @@ R$ 24,90 (decisão do usuário, D-016). Líquido aproximado na Kiwify R$ 20,17 e
 ## Pendências antes de publicar a página (não resolvidas aqui)
 1. ✅ Fatos do guia conferidos na v0.2 (`reports/daily/2026-12-16-revisao-produto-kit-negociacao.md`).
 2. ✅ Entrega em arquivos: PDF + 2 .xlsx gerados por `scripts/build_kit.py` (sem link /copy).
-3. Definir e-mail de suporte e plataforma (usuário). Placeholders na página: `{{EMAIL_SUPORTE}}`, `{{NOME_AUTOR_OU_EMPRESA}}`.
+3. ✅ Suporte: vitrin3inteligente@gmail.com; autor: Vitrin3 Inteligente; plataformas: Eduzz, Kiwify e Hotmart (D-017).
 4. Revisão do quality-reviewer e aprovação do usuário.
 5. Nenhuma prova social existe ainda: a página não tem depoimentos nem números. Só incluir quando houver compradores reais com autorização.

@@ -413,7 +413,7 @@ Este guia é um material educativo e de organização pessoal. Não constitui co
 
 Este material é de uso pessoal. Não revenda nem redistribua o arquivo.
 
-Dúvidas sobre o material: {{EMAIL_SUPORTE}}
+Dúvidas sobre o material: vitrin3inteligente@gmail.com
 
 © 2026 Vitrin3 Inteligente. Todos os direitos reservados.
 
