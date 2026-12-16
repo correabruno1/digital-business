@@ -2,7 +2,7 @@ canal: tiktok
 formato: video-curto
 oferta: sem-oferta
 link: nenhum
-status: draft
+status: approved
 
 # Peça 01 — "Para onde foi meu salário?"
 

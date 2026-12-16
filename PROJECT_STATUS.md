@@ -8,7 +8,7 @@
 |---|---|
 | 0. Infraestrutura, agentes, permissões | ✅ Concluída |
 | 1. Descoberta de nichos (Ciclo 1) | ✅ Concluída — nicho escolhido |
-| 2. Validação (oferta afiliada + 10 conteúdos teste) | 🟡 10 rascunhos revisados — aguardando aprovação e links do usuário |
+| 2. Validação (oferta afiliada + 10 conteúdos teste) | 🟡 Peças 01–08 aprovadas — aguardando links e publicação manual |
 | 3. Produção (produto próprio + página + 15–20 peças) | ⏸ Bloqueada |
 | 4. Otimização + automação agendada | ⏸ Bloqueada |
 
@@ -19,13 +19,13 @@
 | Oferta afiliada | ✅ Me Poupe! + Equilíbrio Financeiro (condicional) + Casais Inteligentes (D-011) |
 | Ideia de produto próprio | ⏳ pendente |
 | Preço do produto | ⏳ pendente |
-| Liberação de publicação | ⏳ pendente |
+| Liberação de publicação | ✅ Peças 01–08 (D-012); 09–10 pendentes da turma do curso |
 
 ## Receita confirmada
 R$ 0,00 (nenhuma venda registrada). Meta: R$ 2.000/mês.
 
 ## Próxima ação
-Usuário: (1) aprovar as peças 01–08 em `publishing/drafts/` (09–10 só após confirmar turma aberta do curso); (2) cadastrar-se na Amazon Associados/Hotmart e fornecer links por canal; (3) publicar manualmente e registrar métricas em `data/analytics/content-metrics.csv` após 7 dias. Depois: growth-analyst compara peças e canais.
+Usuário: (1) gerar links de afiliado (Amazon Associados com um ID por canal; Hotmart quando houver turma); (2) trocar `{{LINK_AFILIADO}}` nas peças de `publishing/approved/` e publicar manualmente; (3) mover cada peça publicada para `publishing/published/` (anotar a URL do post); (4) após 7 dias, preencher `data/analytics/content-metrics.csv`. Depois: growth-analyst.
 
 ## Histórico
 - 2026-12-16 — Estrutura criada; 7 agentes; skill `discover-niches`; permissões; briefing da 1ª pesquisa. Testes de validação executados (ver README › Testes).
@@ -34,3 +34,4 @@ Usuário: (1) aprovar as peças 01–08 em `publishing/drafts/` (09–10 só ap�
 - 2026-12-16 — Ciclo 2: affiliate-scout levantou 15 ofertas; revisão encontrou 3 bloqueantes (fontes), corrigidos em 1 retrabalho. Recomendadas: Me Poupe! (Amazon), Equilíbrio Financeiro/Cerbasi (Hotmart, condicional), Casais Inteligentes (Amazon, alternativa). Bolso Sem Dívidas rebaixado a reserva (crédito/renda extra). Limitação: WebFetch não resolve hotmart.com/amazon mesmo com host liberado; dados vêm de trechos de busca.
 - 2026-12-16 — Usuário escolheu as 3 ofertas sugeridas (D-011). Brief de teste criado.
 - 2026-12-16 — `/create-content`: 10 rascunhos em `publishing/drafts/`; revisão sem bloqueantes, ajustes em 6 peças aplicados em 1 retrabalho (`reports/daily/2026-12-16-revisao-conteudos-lote1.md`). Criada planilha `data/analytics/content-metrics.csv`.
+- 2026-12-16 — Usuário aprovou as peças 01–08 (D-012); movidas para `publishing/approved/`.

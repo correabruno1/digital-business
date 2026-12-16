@@ -2,7 +2,7 @@ canal: pinterest
 formato: pin
 oferta: me-poupe
 link: {{LINK_AFILIADO}}
-status: draft
+status: approved
 
 > Link de afiliado — posso receber comissão
 

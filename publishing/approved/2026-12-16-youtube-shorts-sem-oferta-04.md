@@ -2,7 +2,7 @@ canal: youtube-shorts
 formato: video-curto
 oferta: sem-oferta
 link: nenhum
-status: draft
+status: approved
 
 # Peça 04 — Ordem de prioridade para pagar contas atrasadas
 

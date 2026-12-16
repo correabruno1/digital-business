@@ -50,3 +50,7 @@ O usuário quer o projeto em **D:**. Caminho padrão: `D:\digital-business`. A s
 **Decisão do usuário:** testar as três ofertas sugeridas: livro *Me Poupe!* (Amazon BR), *Curso Equilíbrio Financeiro* de Gustavo Cerbasi (Hotmart, condicional à turma aberta) e livro *Casais Inteligentes Enriquecem Juntos* (Amazon BR).
 **Consequência:** brief de teste em `workspace/scripts/2026-12-16-brief-teste-ciclo2.md`; 10 peças em `publishing/drafts/` com `{{LINK_AFILIADO}}`. Links reais e comissões dependem do cadastro do usuário. Bolso Sem Dívidas fica em reserva.
 **Medição:** um ID de rastreamento da Amazon por canal e links separados por canal na Hotmart (quando disponível), para comparar canais sem ferramentas pagas.
+
+## D-012 — Peças 01–08 aprovadas para publicação (2026-12-16)
+**Decisão do usuário:** aprovar as peças 01–08 do lote 1 (Ciclo 2). Movidas para `publishing/approved/` com `status: approved`.
+**Condições:** publicação manual pelo usuário, após substituir `{{LINK_AFILIADO}}` pelos links reais (um ID de rastreamento por canal). Peças 09–10 permanecem em `drafts/` até a confirmação da turma aberta do curso. Após publicar, mover para `publishing/published/` com a URL do post e registrar métricas em `data/analytics/content-metrics.csv`.
