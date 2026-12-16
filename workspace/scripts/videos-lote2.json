@@ -1,0 +1,82 @@
+[
+  {"id": "11-tiktok-regra-48h", "cards": [
+    {"dur": 3, "title": "Compra por impulso? Espere 48 horas", "size": 100},
+    {"dur": 11, "badge": "1", "title": "Anote o item e a data", "sub": "a vontade de comprar costuma mudar com o tempo"},
+    {"dur": 12, "badge": "2", "title": "Pergunte: preciso ou quero aliviar?", "sub": "nas 48 horas, a resposta fica mais clara"},
+    {"dur": 10, "badge": "3", "title": "Se passar, compre com o orçamento", "sub": "se a vontade sumir, você economizou"},
+    {"dur": 4, "title": "Salva e testa na próxima compra", "sub": "qual compra por impulso você mais se arrependeu?"}
+  ]},
+  {"id": "12-shorts-lugares-dinheiro-vaza", "cards": [
+    {"dur": 3, "title": "5 lugares onde o dinheiro vaza", "size": 100},
+    {"dur": 7, "badge": "1", "title": "Assinaturas esquecidas", "sub": "apps e planos que você ativou e não usa mais"},
+    {"dur": 6, "badge": "2", "title": "Tarifas que se repetem", "sub": "cada uma parece pouca; somadas, pesam"},
+    {"dur": 6, "badge": "3", "title": "Delivery por impulso", "sub": "conte os pedidos do último mês"},
+    {"dur": 6, "badge": "4", "title": "Parcelas pequenas que somam", "sub": "cada parcela parece leve no mês"},
+    {"dur": 6, "badge": "5", "title": "Juros de atraso", "sub": "confira o valor real antes de pagar com atraso"},
+    {"dur": 8, "title": "Me Poupe!, de Nathalia Arcuri", "sub": "para aprofundar · link no perfil do canal", "note": "Link de afiliado — posso receber comissão · #publi"}
+  ]},
+  {"id": "13-tiktok-conta-conjunta-separada-mista", "cards": [
+    {"dur": 3, "title": "Conta conjunta, separada ou mista?", "size": 100},
+    {"dur": 9, "badge": "1", "title": "Conjunta: visão única", "sub": "exige combinar cada gasto"},
+    {"dur": 9, "badge": "2", "title": "Separada: autonomia", "sub": "exige acordo claro sobre a divisão"},
+    {"dur": 10, "badge": "3", "title": "Mista: caixa comum + pessoal", "sub": "defina o valor do caixa e revise"},
+    {"dur": 6, "title": "Não existe modelo certo", "sub": "o melhor é o que os dois cumprem"},
+    {"dur": 6, "title": "Casais Inteligentes Enriquecem Juntos", "size": 76, "sub": "Gustavo Cerbasi · para aprofundar · link na bio", "note": "Link de afiliado — posso receber comissão · #publi"}
+  ]},
+  {"id": "14-shorts-reserva-emergencia", "cards": [
+    {"dur": 3, "title": "Antes de investir, existe um passo", "size": 96},
+    {"dur": 9, "badge": "1", "title": "Reserva de emergência", "sub": "dinheiro guardado para imprevistos"},
+    {"dur": 10, "badge": "2", "title": "Comece com um valor fixo", "sub": "pode ser pequeno; o hábito importa"},
+    {"dur": 9, "badge": "3", "title": "Lugar seguro e de fácil acesso", "sub": "separado do dinheiro do dia a dia"},
+    {"dur": 6, "title": "Isso não é recomendação de investimento", "size": 72, "style": "aviso"},
+    {"dur": 3, "title": "Comente 'reserva' para o próximo vídeo", "sub": "sobre organização do mês"}
+  ]},
+  {"id": "15-tiktok-orcamento-3-colunas", "cards": [
+    {"dur": 3, "title": "Orçamento em 3 colunas, agora", "size": 100},
+    {"dur": 8, "badge": "1", "title": "Entra", "sub": "tudo que de fato chegou no mês"},
+    {"dur": 8, "badge": "2", "title": "Sai fixo", "sub": "aluguel, luz, água, internet, transporte"},
+    {"dur": 8, "badge": "3", "title": "Sai variável", "sub": "mercado, lazer, delivery: onde dá para mexer"},
+    {"dur": 7, "title": "Quanto sobrou?", "sub": "se faltar, comece pela coluna variável"},
+    {"dur": 6, "title": "Me Poupe!, de Nathalia Arcuri", "sub": "para aprofundar · link na bio", "note": "Link de afiliado — posso receber comissão · #publi"}
+  ]},
+  {"id": "16-shorts-meta-a-dois", "cards": [
+    {"dur": 3, "title": "Meta a dois: quando os dois topam", "size": 96},
+    {"dur": 9, "badge": "1", "title": "Cada um escreve a meta", "sub": "em uma frase, sem julgar a do outro"},
+    {"dur": 9, "badge": "2", "title": "Procurem o ponto em comum", "sub": "viagem, reforma pequena, colchão para imprevistos"},
+    {"dur": 10, "badge": "3", "title": "Exemplo (fictício): meta de R$ 1.200", "sub": "R$ 200 por mês = 6 meses · ajustem se precisar"},
+    {"dur": 6, "title": "Combinem como acompanhar", "sub": "uma conversa por mês, 10 minutos, sem cobrança"},
+    {"dur": 6, "title": "Casais Inteligentes Enriquecem Juntos", "size": 76, "sub": "Gustavo Cerbasi · para aprofundar · link no perfil do canal", "note": "Link de afiliado — posso receber comissão · #publi"}
+  ]},
+  {"id": "17-tiktok-perguntas-credor", "cards": [
+    {"dur": 3, "title": "Vai negociar uma dívida?", "size": 100},
+    {"dur": 8, "badge": "1", "title": "Valor total, com todas as taxas", "sub": "não olhe só a parcela"},
+    {"dur": 8, "badge": "2", "title": "Número de parcelas e vencimentos", "sub": "anote cada data"},
+    {"dur": 9, "badge": "3", "title": "Juros e o que acontece se atrasar", "sub": "pergunte antes de assinar"},
+    {"dur": 8, "badge": "4", "title": "Tudo por escrito + comprovante", "sub": "guarde cada pagamento"},
+    {"dur": 4, "title": "A parcela cabe no orçamento?", "sub": "se não cabe, não feche"}
+  ]},
+  {"id": "18-shorts-mito-ganhar-mais", "cards": [
+    {"dur": 3, "title": "Mito: preciso ganhar mais para guardar", "size": 84},
+    {"dur": 8, "badge": "1", "title": "Começar não depende de sobra grande", "sub": "depende de hábito e regularidade"},
+    {"dur": 9, "badge": "2", "title": "Valor pequeno e fixo", "sub": "separado no dia em que o dinheiro entra"},
+    {"dur": 8, "badge": "3", "title": "Anote os gastos e veja os padrões", "sub": "entender para onde vai o dinheiro"},
+    {"dur": 6, "title": "Isso não é recomendação de investimento", "size": 72, "style": "aviso"},
+    {"dur": 6, "title": "Me Poupe!, de Nathalia Arcuri", "sub": "para aprofundar · link no perfil do canal", "note": "Link de afiliado — posso receber comissão · #publi"}
+  ]},
+  {"id": "19-tiktok-quem-ganha-mais", "cards": [
+    {"dur": 3, "title": "Quem ganha mais paga mais?", "size": 100},
+    {"dur": 9, "badge": "1", "title": "Divisão proporcional", "sub": "cada um paga conforme a renda"},
+    {"dur": 12, "title": "Exemplo (fictício): conta de R$ 3.000", "sub": "renda de R$ 4.000 e R$ 2.000: paga R$ 2.000 e R$ 1.000"},
+    {"dur": 8, "badge": "2", "title": "Divisão igual", "sub": "R$ 1.500 cada: pode pesar mais para quem ganha menos"},
+    {"dur": 5, "title": "Combinem o modelo e revisem", "sub": "revisem sempre que a renda mudar"},
+    {"dur": 6, "title": "Casais Inteligentes Enriquecem Juntos", "size": 76, "sub": "Gustavo Cerbasi · para aprofundar · link na bio", "note": "Link de afiliado — posso receber comissão · #publi"}
+  ]},
+  {"id": "20-shorts-virada-de-mes", "cards": [
+    {"dur": 3, "title": "Checklist de virada de mês: 5 min", "size": 84},
+    {"dur": 7, "badge": "1", "title": "Saldo e total que sobrou", "sub": "anote o número de todas as contas"},
+    {"dur": 8, "badge": "2", "title": "Contas do próximo mês", "sub": "confirme o valor separado para cada uma"},
+    {"dur": 8, "badge": "3", "title": "Assinaturas e cobranças", "sub": "cancele o que você não usa"},
+    {"dur": 7, "badge": "4", "title": "Uma prioridade para o mês", "sub": "escreva só uma"},
+    {"dur": 7, "badge": "5", "title": "Repita na próxima virada", "sub": "qual item você mais esquece?"}
+  ]}
+]
