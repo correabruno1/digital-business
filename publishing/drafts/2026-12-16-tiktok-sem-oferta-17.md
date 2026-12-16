@@ -12,7 +12,7 @@ status: draft
 
 ## Gancho (0–3s)
 Falado: "Vai negociar uma dívida? Antes de aceitar qualquer proposta, faça estas perguntas."
-Texto na tela: "O que perguntar antes de negociar"
+Texto na tela: "Vai negociar uma dívida?"
 
 ## Roteiro falado (total ~40s)
 - **0–3s** — Gancho (acima).
@@ -22,12 +22,13 @@ Texto na tela: "O que perguntar antes de negociar"
 - **28–36s** — "Peça tudo por escrito e guarde o comprovante do acordo e de cada pagamento."
 - **36–40s** — "Antes de fechar, confira se a parcela cabe no seu orçamento. Se não cabe, não feche. Comente qual pergunta você mais esquece de fazer."
 
-## Texto na tela
-1. "1. Valor total, com todas as taxas"
-2. "2. Número de parcelas e vencimentos"
-3. "3. Juros e o que acontece se atrasar"
-4. "4. Tudo por escrito + comprovante"
-5. "A parcela cabe no orçamento? Se não, não feche."
+## Texto na tela (igual aos cartões do vídeo)
+1. "Vai negociar uma dívida?" (gancho)
+2. "Valor total, com todas as taxas" — "não olhe só a parcela"
+3. "Número de parcelas e vencimentos" — "anote cada data"
+4. "Juros e o que acontece se atrasar" — "pergunte antes de assinar"
+5. "Tudo por escrito + comprovante" — "guarde cada pagamento"
+6. "A parcela cabe no orçamento?" — "se não cabe, não feche"
 
 ## CTA
 "Salva e comenta: qual pergunta você mais esquece de fazer?"
@@ -40,4 +41,4 @@ O que perguntar ao credor antes de fechar uma negociação: valor total, número
 
 ## Adaptação (YouTube Shorts e Reels)
 - **Shorts:** igual ao roteiro; CTA "comente" mantido.
-- **Reels:** iniciar pelo texto na tela "O que perguntar antes de negociar"; os quatro itens em cortes de quatro segundos.
+- **Reels:** iniciar pelo texto na tela "Vai negociar uma dívida?"; os quatro itens em cortes de quatro segundos.

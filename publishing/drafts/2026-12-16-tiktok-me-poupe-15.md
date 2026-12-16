@@ -13,8 +13,8 @@ status: draft
 **Duração:** 40s
 
 ## Gancho (0–3s)
-Falado: "Faça agora um orçamento em 3 colunas. Leva uns 10 minutos."
-Texto na tela: "Orçamento em 3 colunas"
+Falado: "Faça agora um orçamento em 3 colunas. Pode ser feito em poucos minutos."
+Texto na tela: "Orçamento em 3 colunas, agora"
 
 ## Roteiro falado (total ~40s)
 - **0–3s** — Gancho (acima).
@@ -22,14 +22,15 @@ Texto na tela: "Orçamento em 3 colunas"
 - **11–19s** — "Coluna 2: sai fixo. Aluguel, luz, água, internet, transporte, escola. São gastos que se repetem todo mês."
 - **19–27s** — "Coluna 3: sai variável. Mercado, lazer, delivery, farmácia. É aqui que você pode mexer primeiro."
 - **27–34s** — "Agora compare: quanto sobrou? Se faltar dinheiro, comece pela coluna variável e preserve as contas essenciais."
-- **34–40s** — "Para aprofundar, o livro Me Poupe!, da Nathalia Arcuri, é um bom caminho. Publi: link de afiliado, posso receber comissão. Link na bio."
+- **34–40s** — "Se quiser aprofundar, o livro Me Poupe!, da Nathalia Arcuri, é uma opção. Publi: link de afiliado, posso receber comissão. Link na bio."
 
-## Texto na tela
-1. "1. Entra: o que de fato chegou"
-2. "2. Sai fixo: se repete todo mês"
-3. "3. Sai variável: onde dá para mexer"
-4. "Me Poupe!, Nathalia Arcuri: aprofundamento, não milagre"
-5. "Link de afiliado — posso receber comissão · #publi"
+## Texto na tela (igual aos cartões do vídeo)
+1. "Orçamento em 3 colunas, agora" (gancho)
+2. "Entra" — "tudo que de fato chegou no mês"
+3. "Sai fixo" — "aluguel, luz, água, internet, transporte, escola"
+4. "Sai variável" — "mercado, lazer, delivery: onde dá para mexer"
+5. "Quanto sobrou?" — "se faltar, comece pela coluna variável"
+6. "Me Poupe!, de Nathalia Arcuri" — "para aprofundar · link na bio" + "Link de afiliado — posso receber comissão · #publi"
 
 ## CTA
 "Faça as 3 colunas hoje e comente quanto sobrou. Link do livro na bio."
@@ -41,5 +42,5 @@ Orçamento em 3 colunas: entra, sai fixo e sai variável. Faça no papel ou em u
 #publi #organizacaofinanceira #orcamentopessoal #financaspessoais
 
 ## Adaptação (YouTube Shorts e Reels)
-- **Shorts:** igual ao roteiro; no final, "link no perfil do canal" na fala e na descrição, com a capa do livro na tela.
+- **Shorts:** igual ao roteiro; no final, "link no perfil do canal" na fala e na tela, com a capa do livro.
 - **Reels:** iniciar com "Entra / Sai fixo / Sai variável" como três cortes; aviso "Link de afiliado" nos primeiros caracteres da legenda.

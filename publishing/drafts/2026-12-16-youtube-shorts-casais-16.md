@@ -14,7 +14,7 @@ status: draft
 
 ## Gancho (0–3s)
 Falado: "Meta de dinheiro a dois funciona quando os dois querem a mesma coisa."
-Texto na tela: "Meta a dois: como escolher"
+Texto na tela: "Meta a dois: quando os dois topam"
 
 ## Roteiro falado (total ~43s)
 - **0–3s** — Gancho (acima).
@@ -24,13 +24,13 @@ Texto na tela: "Meta a dois: como escolher"
 - **31–37s** — "Por fim, combinem como vão acompanhar: uma conversa por mês, de 10 minutos, sem cobrança."
 - **37–43s** — "Para aprofundar o tema a dois, o livro Casais Inteligentes Enriquecem Juntos, do Gustavo Cerbasi, é uma opção. Publi: link de afiliado, posso receber comissão. Link no perfil do canal."
 
-## Texto na tela
-1. "1. Cada um escreve a meta em uma frase"
-2. "2. Procurem o que os dois topam"
-3. "3. Transforme em valor e prazo"
-4. "Exemplo (fictício): R$ 1.200 ÷ R$ 200 por mês = 6 meses"
-5. "Casais Inteligentes Enriquecem Juntos, Cerbasi: aprofundamento"
-6. "Link de afiliado — posso receber comissão · #publi"
+## Texto na tela (igual aos cartões do vídeo)
+1. "Meta a dois: quando os dois topam" (gancho)
+2. "Cada um escreve a meta" — "em uma frase, sem julgar a do outro"
+3. "Procurem o ponto em comum" — "viagem, reforma pequena, colchão para imprevistos"
+4. "Exemplo (fictício): meta de R$ 1.200" — "R$ 200 por mês = 6 meses · ajustem se precisar"
+5. "Combinem como acompanhar" — "uma conversa por mês, 10 minutos, sem cobrança"
+6. "Casais Inteligentes Enriquecem Juntos" — "Gustavo Cerbasi · para aprofundar · link no perfil do canal" + "Link de afiliado — posso receber comissão · #publi"
 
 ## CTA
 "Qual meta vocês escolheram? Comente, sem valores pessoais. Link no perfil do canal para o livro."

@@ -12,7 +12,7 @@ status: draft
 
 ## Gancho (0–3s)
 Falado: "Antes de pensar em investir, existe um passo que vem primeiro."
-Texto na tela: "Reserva de emergência: o primeiro passo"
+Texto na tela: "Antes de investir: reserva de emergência"
 
 ## Roteiro falado (total ~40s)
 - **0–3s** — Gancho (acima).
@@ -22,14 +22,16 @@ Texto na tela: "Reserva de emergência: o primeiro passo"
 - **31–37s** — "Só depois dessa base faz sentido pensar em outros objetivos. Isso não é recomendação de investimento: avalie o seu caso ou procure um profissional habilitado."
 - **37–40s** — CTA (abaixo).
 
-## Texto na tela
-1. "1. Guarde para imprevistos"
-2. "2. Comece com um valor fixo, mesmo pequeno"
-3. "3. Lugar seguro e de fácil acesso"
-4. "Isso não é recomendação de investimento"
+## Texto na tela (igual aos cartões do vídeo)
+1. "Antes de investir: reserva de emergência" (gancho)
+2. "Reserva de emergência" — "dinheiro guardado para imprevistos"
+3. "Comece com um valor fixo" — "pode ser pequeno; o hábito importa"
+4. "Lugar seguro e de fácil acesso" — "separado do dinheiro do dia a dia"
+5. "Isso não é recomendação de investimento" (aviso até o fim da peça)
+6. "Salve para começar sua reserva" — "siga o perfil para o próximo passo"
 
 ## CTA
-"Comente 'reserva' se quer o próximo vídeo sobre organização do mês."
+"Salve para começar sua reserva. Siga o perfil para o próximo passo da reserva."
 
 ## Legenda
 Reserva de emergência: um dinheiro guardado para imprevistos, começando com o que cabe no seu orçamento. Guarde em lugar seguro e de fácil acesso, separado do dinheiro do dia a dia. Isso não é recomendação de investimento.
@@ -38,5 +40,5 @@ Reserva de emergência: um dinheiro guardado para imprevistos, começando com o 
 #educacaofinanceira #reservadeemergencia #financaspessoais
 
 ## Adaptação (TikTok e Reels)
-- **TikTok:** igual ao roteiro; CTA "comente reserva".
-- **Reels:** iniciar com o texto na tela "Reserva de emergência"; manter o aviso "Isso não é recomendação de investimento" em tela até o fim.
+- **TikTok:** igual ao roteiro; CTA "salve para começar sua reserva".
+- **Reels:** iniciar com o texto na tela "Antes de investir: reserva de emergência"; manter o aviso "Isso não é recomendação de investimento" em tela até o fim.

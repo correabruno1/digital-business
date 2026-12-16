@@ -24,13 +24,13 @@ Texto na tela: "Conta conjunta, separada ou mista?"
 - **31–37s** — "Não existe modelo certo. O melhor é o que os dois entendem e cumprem. Testem um mês e revisem juntos."
 - **37–43s** — "Para aprofundar a conversa a dois, o livro Casais Inteligentes Enriquecem Juntos, do Gustavo Cerbasi, é uma opção. Publi: link de afiliado, posso receber comissão. Link na bio."
 
-## Texto na tela
-1. "Conjunta: visão única, exige combinar"
-2. "Separada: autonomia, exige acordo claro"
-3. "Mista: caixa comum + pessoal"
-4. "Não existe modelo certo: o que os dois cumprem"
-5. "Casais Inteligentes Enriquecem Juntos, Cerbasi: aprofundamento"
-6. "Link de afiliado — posso receber comissão · #publi"
+## Texto na tela (igual aos cartões do vídeo)
+1. "Conta conjunta, separada ou mista?" (gancho)
+2. "Conjunta: visão única" — "exige combinar cada gasto"
+3. "Separada: autonomia" — "exige acordo claro sobre a divisão"
+4. "Mista: caixa comum + pessoal" — "defina o valor do caixa e revise"
+5. "Não existe modelo certo" — "o melhor é o que os dois cumprem"
+6. "Casais Inteligentes Enriquecem Juntos" — "Gustavo Cerbasi · para aprofundar · link na bio" + "Link de afiliado — posso receber comissão · #publi"
 
 ## CTA
 "Qual modelo vocês usam hoje? Comenta aqui. Link do livro na bio."
@@ -42,5 +42,5 @@ Conta conjunta, separada ou mista? Cada modelo tem vantagens e pontos de atenç�
 #publi #financasemcasal #dinheiroacasal #educacaofinanceira
 
 ## Adaptação (YouTube Shorts e Reels)
-- **Shorts:** igual ao roteiro; aviso "link no perfil do canal" na fala final e na descrição; capa do livro no último segundo.
+- **Shorts:** igual ao roteiro; aviso "link no perfil do canal" na fala final e na tela; capa do livro no último segundo.
 - **Reels:** começar pelo texto na tela "Conta conjunta, separada ou mista?"; os três modelos em cortes de três segundos; aviso "Link de afiliado" nos primeiros caracteres da legenda.

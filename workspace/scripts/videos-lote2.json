@@ -1,7 +1,7 @@
 [
   {"id": "11-tiktok-regra-48h", "cards": [
-    {"dur": 3, "title": "Compra por impulso? Espere 48 horas", "size": 100},
-    {"dur": 11, "badge": "1", "title": "Anote o item e a data", "sub": "a vontade de comprar costuma mudar com o tempo"},
+    {"dur": 3, "title": "Regra das 48 horas", "size": 100},
+    {"dur": 11, "badge": "1", "title": "Anote o item e a data", "sub": "a vontade de comprar pode mudar com o tempo"},
     {"dur": 12, "badge": "2", "title": "Pergunte: preciso ou quero aliviar?", "sub": "nas 48 horas, a resposta fica mais clara"},
     {"dur": 10, "badge": "3", "title": "Se passar, compre com o orçamento", "sub": "se a vontade sumir, você economizou"},
     {"dur": 4, "title": "Salva e testa na próxima compra", "sub": "qual compra por impulso você mais se arrependeu?"}
@@ -24,17 +24,17 @@
     {"dur": 6, "title": "Casais Inteligentes Enriquecem Juntos", "size": 76, "sub": "Gustavo Cerbasi · para aprofundar · link na bio", "note": "Link de afiliado — posso receber comissão · #publi"}
   ]},
   {"id": "14-shorts-reserva-emergencia", "cards": [
-    {"dur": 3, "title": "Antes de investir, existe um passo", "size": 96},
+    {"dur": 3, "title": "Antes de investir: reserva de emergência", "size": 90},
     {"dur": 9, "badge": "1", "title": "Reserva de emergência", "sub": "dinheiro guardado para imprevistos"},
     {"dur": 10, "badge": "2", "title": "Comece com um valor fixo", "sub": "pode ser pequeno; o hábito importa"},
     {"dur": 9, "badge": "3", "title": "Lugar seguro e de fácil acesso", "sub": "separado do dinheiro do dia a dia"},
     {"dur": 6, "title": "Isso não é recomendação de investimento", "size": 72, "style": "aviso"},
-    {"dur": 3, "title": "Comente 'reserva' para o próximo vídeo", "sub": "sobre organização do mês"}
+    {"dur": 3, "title": "Salve para começar sua reserva", "sub": "siga o perfil para o próximo passo"}
   ]},
   {"id": "15-tiktok-orcamento-3-colunas", "cards": [
     {"dur": 3, "title": "Orçamento em 3 colunas, agora", "size": 100},
     {"dur": 8, "badge": "1", "title": "Entra", "sub": "tudo que de fato chegou no mês"},
-    {"dur": 8, "badge": "2", "title": "Sai fixo", "sub": "aluguel, luz, água, internet, transporte"},
+    {"dur": 8, "badge": "2", "title": "Sai fixo", "sub": "aluguel, luz, água, internet, transporte, escola"},
     {"dur": 8, "badge": "3", "title": "Sai variável", "sub": "mercado, lazer, delivery: onde dá para mexer"},
     {"dur": 7, "title": "Quanto sobrou?", "sub": "se faltar, comece pela coluna variável"},
     {"dur": 6, "title": "Me Poupe!, de Nathalia Arcuri", "sub": "para aprofundar · link na bio", "note": "Link de afiliado — posso receber comissão · #publi"}
@@ -67,7 +67,7 @@
     {"dur": 3, "title": "Quem ganha mais paga mais?", "size": 100},
     {"dur": 9, "badge": "1", "title": "Divisão proporcional", "sub": "cada um paga conforme a renda"},
     {"dur": 12, "title": "Exemplo (fictício): conta de R$ 3.000", "sub": "renda de R$ 4.000 e R$ 2.000: paga R$ 2.000 e R$ 1.000"},
-    {"dur": 8, "badge": "2", "title": "Divisão igual", "sub": "R$ 1.500 cada: pode pesar mais para quem ganha menos"},
+    {"dur": 8, "badge": "2", "title": "Exemplo (fictício): divisão igual", "sub": "R$ 1.500 cada: pode pesar mais para quem ganha menos"},
     {"dur": 5, "title": "Combinem o modelo e revisem", "sub": "revisem sempre que a renda mudar"},
     {"dur": 6, "title": "Casais Inteligentes Enriquecem Juntos", "size": 76, "sub": "Gustavo Cerbasi · para aprofundar · link na bio", "note": "Link de afiliado — posso receber comissão · #publi"}
   ]},

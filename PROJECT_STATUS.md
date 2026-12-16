@@ -37,3 +37,4 @@ Usuário: seguir `publishing/GUIA-PUBLICACAO-LOTE1.md` — (1) TikTok conta come
 - 2026-12-16 — Usuário aprovou as peças 01–08 (D-012); movidas para `publishing/approved/`.
 - 2026-12-16 — Marca Vitrin3 Inteligente: kit visual, 4 vídeos (01, 02, 04, 05), guia de publicação, declaração da Amazon nas legendas (D-013). Instagram e Pinterest (03, 06, 07, 08) aguardam criação das contas.
 - 2026-12-16 — IDs de rastreamento recebidos: TikTok `achadinhostt-20`, YouTube `achadinhosyt-20`, reserva `vitrin3inteli-20`. 4 links gerados.
+- 2026-12-16 — Lote 2 (peças 11–20, TikTok/Shorts): brief, 10 rascunhos + 10 vídeos em `publishing/drafts/` e `publishing/drafts/video/`; revisão sem bloqueantes, ajustes aplicados em 1 retrabalho (`reports/daily/2026-12-16-revisao-conteudos-lote2.md`). Aguardando aprovação do usuário.

@@ -21,14 +21,15 @@ Texto na tela: "Regra das 48 horas"
 - **26–36s** — "Se a vontade sumir, você economizou. Se continuar fazendo sentido, compre dentro do orçamento que você já separou."
 - **36–40s** — CTA (abaixo).
 
-## Texto na tela
-1. "1. Anote o item e a data"
-2. "2. Espere 48 horas"
-3. "3. Pergunte: preciso ou quero aliviar?"
-4. "Se ainda fizer sentido, compre dentro do orçamento"
+## Texto na tela (igual aos cartões do vídeo)
+1. "Regra das 48 horas" (gancho)
+2. "Anote o item e a data" — "a vontade de comprar pode mudar com o tempo"
+3. "Pergunte: preciso ou quero aliviar?" — "nas 48 horas, a resposta fica mais clara"
+4. "Se passar, compre com o orçamento" — "se a vontade sumir, você economizou"
+5. "Salva e testa na próxima compra" — "qual compra por impulso você mais se arrependeu?"
 
 ## CTA
-"Salva esse vídeo e testa a regra na próxima compra. Qual compra por impulso você mais se arrependeu? Conta aqui."
+"Salva e testa na próxima compra. Siga o perfil para a próxima regra. Qual compra por impulso você mais se arrependeu? Conta aqui."
 
 ## Legenda
 Regra das 48 horas: anote a compra por impulso, espere dois dias e decida depois. Uma pausa simples que ajuda a separar necessidade de vontade momentânea.
@@ -38,4 +39,4 @@ Regra das 48 horas: anote a compra por impulso, espere dois dias e decida depois
 
 ## Adaptação (YouTube Shorts e Reels)
 - **Shorts:** igual ao roteiro; trocar o CTA final por "comente qual compra você mais se arrependeu".
-- **Reels:** iniciar com o texto na tela "Regra das 48 horas"; manter os quatro textos na tela como cortes rápidos.
+- **Reels:** iniciar com o texto na tela "Regra das 48 horas"; manter os cinco textos na tela como cortes rápidos.
