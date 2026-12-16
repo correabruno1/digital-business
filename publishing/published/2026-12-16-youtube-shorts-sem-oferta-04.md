@@ -1,3 +1,6 @@
+url_post: https://youtube.com/shorts/gyPhB2QlwWU
+data_publicacao: 2026-12-16
+obs: publicado sem narração (vídeo sem áudio)
 canal: youtube-shorts
 formato: video-curto
 oferta: sem-oferta

@@ -1,7 +1,7 @@
 canal: tiktok
 formato: video-curto
 oferta: me-poupe
-link: {{LINK_AFILIADO}}
+link: tiktok https://www.amazon.com.br/dp/6555640782?tag=achadinhostt-20 | youtube https://www.amazon.com.br/dp/6555640782?tag=achadinhosyt-20
 status: approved
 
 > Link de afiliado — posso receber comissão

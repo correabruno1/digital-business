@@ -12,6 +12,10 @@ from PIL import Image, ImageDraw, ImageFont
 
 BG, MINT, CREAM, GOLD = "#0F3D3E", "#3DDC97", "#F7F3E9", "#FFC857"
 FONT_DIRS = ["/usr/share/fonts/opentype/inter", "C:/Windows/Fonts"]
+# Sem Inter instalada (ex.: Windows), usa Segoe UI com peso equivalente.
+FALLBACK = {"InterDisplay-Black.otf": "C:/Windows/Fonts/seguibl.ttf",
+            "Inter-SemiBold.otf": "C:/Windows/Fonts/seguisb.ttf"}
+FFMPEG = os.environ.get("FFMPEG", "ffmpeg")
 
 
 def font(name, size):
@@ -19,6 +23,8 @@ def font(name, size):
         p = os.path.join(d, name)
         if os.path.exists(p):
             return ImageFont.truetype(p, size)
+    if os.path.exists(FALLBACK.get(name, "")):
+        return ImageFont.truetype(FALLBACK[name], size)
     return ImageFont.truetype("arial.ttf", size)
 
 
@@ -118,12 +124,13 @@ def video(spec_path, out):
             for i, c in enumerate(v["cards"]):
                 p = os.path.join(tmp, f"{i:02d}.png")
                 card(p, c)
+                p = p.replace("\\", "/")
                 lst.append(f"file '{p}'\nduration {c['dur']}")
             lst.append(f"file '{p}'")  # concat exige repetir o último quadro
             open(os.path.join(tmp, "list.txt"), "w").write("\n".join(lst))
             dst = os.path.join(out, v["id"] + ".mp4")
             total = sum(c["dur"] for c in v["cards"])
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(tmp, "list.txt"),
+            subprocess.run([FFMPEG, "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(tmp, "list.txt"),
                             "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-t", str(total),
                             "-vf", "fps=30,format=yuv420p", "-c:v", "libx264", "-preset", "medium", "-crf", "23",
                             "-c:a", "aac", "-shortest", "-movflags", "+faststart", dst], check=True)

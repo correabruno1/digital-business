@@ -1,3 +1,6 @@
+url_post: https://www.tiktok.com/@vitrin3inteligente/video/7719938563554479361
+data_publicacao: 2026-12-16
+obs: publicado sem narração (vídeo sem áudio)
 canal: tiktok
 formato: video-curto
 oferta: sem-oferta

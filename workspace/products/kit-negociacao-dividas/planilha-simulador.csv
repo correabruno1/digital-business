@@ -1,0 +1,8 @@
+Nº;Credor (descrição genérica);Prioridade;Valor da dívida (R$) - valor cobrado hoje;Dias de atraso;Contato oficial confirmado;Canal confirmado como oficial?;Nº de parcelas propostas;Valor da parcela proposta (R$);Total a pagar (R$);Diferença vs. valor da dívida (R$);% da folga mensal usada;Status;Alerta antigolpe;Observações
+1;EXEMPLO - A companhia de energia;1 - Essencial;295,00;45;Canal do verso da conta;Sim;4;70,00;280,00;-15,00;15,6%;Acordo fechado;;Exemplo fictício
+2;EXEMPLO - Seu banco (cartão);2 - Importante;1700,00;200;App do banco;Sim;12;120,00;1440,00;-260,00;26,7%;Proposta recebida;;Exemplo fictício
+3;EXEMPLO - A loja de roupas;3 - Demais;780,00;120;App da loja;Sim;6;80,00;480,00;-300,00;17,8%;Contraproposta enviada;;Exemplo fictício
+4;EXEMPLO - A operadora de internet;3 - Demais;150,00;60;Central do verso da fatura;Sim;3;50,00;150,00;0,00;11,1%;Proposta recebida;;Exemplo fictício
+5;EXEMPLO - Mensalidade da academia;3 - Demais;240,00;90;Recepção ou site oficial;Sim;4;60,00;240,00;0,00;13,3%;Proposta pedida;;Exemplo fictício
+;;;;;;;;;;;;;;
+;TOTAIS (exemplo);;3165,00;;;;;380,00;2590,00;-575,00;84,4%;;;Disponível no exemplo: R$ 450,00

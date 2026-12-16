@@ -1,0 +1,21 @@
+Seção;Item;Dia do vencimento;Previsto (R$);Realizado (R$);Situação;Alerta;Observações
+Entrada;EXEMPLO - Salário;;1800,00;1800,00;Recebido;;Exemplo fictício
+Entrada;EXEMPLO - Trabalho extra;;200,00;0,00;A vencer;;Exemplo fictício
+Conta fixa;EXEMPLO - Aluguel;5;700,00;700,00;Pago;;Exemplo fictício
+Conta fixa;EXEMPLO - Energia;10;120,00;120,00;Pago;;Exemplo fictício
+Conta fixa;EXEMPLO - Água;12;50,00;0,00;A vencer;;Exemplo fictício
+Conta fixa;EXEMPLO - Internet;15;100,00;0,00;A vencer;;Exemplo fictício
+Conta fixa;EXEMPLO - Transporte;1;200,00;200,00;Pago;;Exemplo fictício
+Variável;EXEMPLO - Mercado;;450,00;210,00;A vencer;;Exemplo fictício
+Variável;EXEMPLO - Farmácia;;60,00;0,00;A vencer;;Exemplo fictício
+Variável;EXEMPLO - Outros;;70,00;25,00;A vencer;;Exemplo fictício
+Parcela de acordo;EXEMPLO - Parcela do acordo da energia;20;70,00;0,00;A vencer;;Exemplo fictício
+Parcela de acordo;EXEMPLO - Parcela do acordo da loja;20;80,00;0,00;A vencer;;Exemplo fictício
+;;;;;;;
+Entradas previstas;;;2000,00;1800,00;;;Totais do exemplo (valores já calculados)
+Contas fixas;;;1170,00;1020,00;;;
+Variáveis;;;580,00;235,00;;;
+Parcelas de acordo;;;150,00;0,00;;;
+Total de saídas;;;1900,00;1255,00;;;
+Saldo do mês;;;100,00;545,00;;;Realizado ainda parcial no exemplo
+Valor para acordos (antes das parcelas);;;250,00;;;;

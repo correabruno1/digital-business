@@ -60,3 +60,21 @@ O usuário quer o projeto em **D:**. Caminho padrão: `D:\digital-business`. A s
 - **Links:** TikTok exige conta comercial (gratuita) ou 1.000 seguidores para link na bio. Nos Shorts, links na descrição e nos comentários não são clicáveis: usar os links do perfil do canal. Um ID de rastreamento da Amazon por canal. Amazon Associados exige 3 vendas qualificadas em 180 dias.
 - **Vídeo:** cartões de texto 1080×1920 gerados por `scripts/render_cards.py` (Pillow + FFmpeg, gratuitos) a partir de `workspace/scripts/videos-*.json`. Narração gravada pelo usuário no editor do app. Vídeos pequenos (<1 MB) são versionados em `publishing/approved/video/`.
 - **Acesso:** a sessão na nuvem não consegue controlar o PC Windows do usuário (recurso indisponível para a conta). Credenciais de redes sociais e da Amazon **não** são fornecidas ao Claude; publicação e cadastros seguem manuais até haver integração oficial por API/OAuth (D-008).
+
+## D-014 — Lote 2 (14 vídeos) e pesquisa de produto próprio barato (2026-12-16)
+**Contexto:** 2 vídeos do lote 1 publicados (TikTok 01, Shorts 04). Usuário quer volume já e caminho para faturar. TikTok comercial (registro de CNPJ) em análise.
+**Decisão do usuário:** produzir o lote 2 com 14 vídeos curtos (TikTok + Shorts, reaproveitados nos dois canais) e, em paralelo, levantar 3 ideias de produto próprio barato para escolha.
+**Regras:** lote 2 segue o brief `workspace/scripts/2026-12-16-brief-lote2.md` e as regras de mensagem do lote 1; vídeos gerados por `scripts/render_cards.py` + narração sintética (`workspace/scripts/narrar_videos.py`). Nada publicado sem aprovação do lote. Produto próprio: só pesquisa de oportunidade agora; criação só após o usuário aprovar ideia e preço (regra 7).
+**Publicação:** agendamento nativo (YouTube Studio / TikTok Studio) pelo usuário; automação por API adiada até auditorias (D-008).
+
+## D-015 — Lote 2 aprovado para publicação (2026-12-16)
+**Decisão do usuário:** aprovar as 14 peças do lote 2 (revisão sem bloqueantes; ajustes em 07, 08, 14 aplicados). Movidas para `publishing/approved/` com `status: approved`. Vídeos narrados em `workspace/media/narrado/l2-*-narrado.mp4`. Publicação manual/agendamento nativo pelo usuário seguindo `publishing/KIT-POSTAGEM-LOTE2.md`. No YouTube, "link na bio" da fala vale como "link no perfil do canal" (descrição explica).
+
+## D-016 — Produto próprio: kit de negociação de dívidas, R$ 24,90 (2026-12-16)
+**Contexto:** pesquisa `workspace/research/2026-12-16-ideias-produto-proprio.md` (confiança média-baixa; vendas de concorrentes e volume de busca indisponíveis).
+**Decisão do usuário:** criar a ideia A — Kit "Negocie sua dívida sem cair em golpe" (PDF com modelos de mensagem ao credor, checklist antigolpe, planilha simuladora de proposta) com a planilha mensal "Contas em dia" (ideia B) como bônus. Preço de teste: **R$ 24,90**.
+**Regras:** sem promessa de desconto, prazo ou "limpar nome"; indicar canais oficiais de negociação de forma genérica e com fonte; ferramentas gratuitas (Google Docs/Sheets, PDF). Plataforma de venda (Kiwify/Hotmart/Eduzz) a definir com o usuário após conferir taxas; cadastro feito pelo usuário. Próximos: product-creator → quality-reviewer → copywriter (página de vendas) → aprovação.
+
+## D-017 — Vender o kit nas 3 plataformas (2026-12-16)
+**Decisão do usuário:** contas criadas na Eduzz, Kiwify e Hotmart (nome Vitrin3 Inteligente) e venda nas três.
+**Como:** mesmo produto e preço (R$ 24,90) nas três; cada checkout associado a um canal para medir origem da venda (Eduzz → TikTok, Kiwify → YouTube, Hotmart → reserva/afiliados). Afiliados desligados até as primeiras vendas. Autor "Vitrin3 Inteligente". Entrega: zip com PDF + 2 .xlsx. Ficha: `workspace/sales-pages/kit-negociacao-dividas/CADASTRO-PLATAFORMAS.md`.

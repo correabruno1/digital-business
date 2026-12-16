@@ -1,7 +1,7 @@
 canal: tiktok
 formato: video-curto
 oferta: casais
-link: {{LINK_AFILIADO}}
+link: tiktok https://www.amazon.com.br/dp/8543101433?tag=achadinhostt-20 | youtube https://www.amazon.com.br/dp/8543101433?tag=achadinhosyt-20
 status: approved
 
 > Link de afiliado — posso receber comissão

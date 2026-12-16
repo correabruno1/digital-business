@@ -1,0 +1,478 @@
+[
+ {
+  "id": "l2-01-fatura-sinais",
+  "cards": [
+   {
+    "dur": 3,
+    "title": "Sua fatura está saindo do controle?",
+    "size": 96
+   },
+   {
+    "dur": 9,
+    "title": "Você só vê o total quando a fatura fecha",
+    "sub": "e aparecem compras que você não lembra"
+   },
+   {
+    "dur": 12,
+    "badge": "3",
+    "title": "Você paga o que cabe e empurra o resto",
+    "sub": "a dívida cresce sem você ver"
+   },
+   {
+    "dur": 10,
+    "title": "Se algum sinal apareceu, não entre em pânico",
+    "sub": "liste todas as faturas com data e valor"
+   },
+   {
+    "dur": 6,
+    "title": "Salva e comenta o sinal que você reconheceu",
+    "size": 80
+   }
+  ]
+ },
+ {
+  "id": "l2-02-lista-dividas-5min",
+  "cards": [
+   {
+    "dur": 3,
+    "title": "Sabe exatamente quanto deve?",
+    "size": 96
+   },
+   {
+    "dur": 9,
+    "title": "Crie quatro colunas",
+    "sub": "credor, valor, atraso e contato"
+   },
+   {
+    "dur": 12,
+    "badge": "1",
+    "title": "Credor, valor e atraso",
+    "sub": "o total que aparece no boleto e a data do vencimento"
+   },
+   {
+    "dur": 10,
+    "badge": "2",
+    "title": "Anote o contato do credor",
+    "sub": "telefone, site ou aplicativo para começar a negociar"
+   },
+   {
+    "dur": 6,
+    "title": "Salva e comenta a coluna mais difícil",
+    "size": 80
+   }
+  ]
+ },
+ {
+  "id": "l2-03-gastos-invisiveis",
+  "cards": [
+   {
+    "dur": 3,
+    "title": "Tem gasto que você nem percebe?",
+    "size": 96
+   },
+   {
+    "dur": 9,
+    "title": "Assinaturas e taxas esquecidas",
+    "sub": "cobranças que se repetem sem você lembrar"
+   },
+   {
+    "dur": 12,
+    "badge": "1",
+    "title": "Procure no extrato o que se repete",
+    "sub": "assinatura, mensal ou taxa"
+   },
+   {
+    "dur": 10,
+    "badge": "2",
+    "title": "Anote nome, valor e dia",
+    "sub": "depois pergunte: eu ainda uso isso?"
+   },
+   {
+    "dur": 8,
+    "title": "Me Poupe!, de Nathalia Arcuri",
+    "sub": "para aprofundar · link na bio",
+    "note": "Link de afiliado — posso receber comissão · #publi"
+   }
+  ]
+ },
+ {
+  "id": "l2-04-pagar-minimo",
+  "cards": [
+   {
+    "dur": 3,
+    "title": "Pagar só o mínimo ajuda mesmo?",
+    "size": 96
+   },
+   {
+    "dur": 9,
+    "title": "Pagar o mínimo evita atraso agora",
+    "sub": "só que o restante pode voltar com juros"
+   },
+   {
+    "dur": 12,
+    "badge": "1",
+    "title": "A dívida antiga soma com as compras novas",
+    "sub": "e o saldo cresce como uma bola de neve"
+   },
+   {
+    "dur": 10,
+    "badge": "2",
+    "title": "Veja o total e o que dá para pagar",
+    "sub": "antes de qualquer crédito novo, negocie"
+   },
+   {
+    "dur": 6,
+    "title": "Salva e comenta: já viu esse efeito?",
+    "size": 80
+   }
+  ]
+ },
+ {
+  "id": "l2-05-meio-a-meio-proporcional",
+  "cards": [
+   {
+    "dur": 3,
+    "title": "Meio a meio é sempre justo?",
+    "size": 96
+   },
+   {
+    "dur": 9,
+    "title": "Meio a meio é simples",
+    "sub": "mas, se a renda é bem diferente, pesa mais para um"
+   },
+   {
+    "dur": 12,
+    "badge": "1",
+    "title": "Proporcional respeita o bolso de cada um",
+    "sub": "exige conversa e contas claras sobre a renda"
+   },
+   {
+    "dur": 10,
+    "badge": "2",
+    "title": "Nenhum modelo serve para todo casal",
+    "sub": "escolham o que faz os dois se sentirem justos"
+   },
+   {
+    "dur": 9,
+    "title": "Casais Inteligentes Enriquecem Juntos",
+    "size": 76,
+    "sub": "Gustavo Cerbasi · para aprofundar · link na bio",
+    "note": "Link de afiliado — posso receber comissão · #publi"
+   }
+  ]
+ },
+ {
+  "id": "l2-06-reserva-pouco",
+  "cards": [
+   {
+    "dur": 3,
+    "title": "Reserva de emergência com pouco dinheiro?",
+    "size": 84
+   },
+   {
+    "dur": 9,
+    "title": "Dinheiro guardado para imprevistos",
+    "sub": "como um conserto. Não é recomendação de investimento."
+   },
+   {
+    "dur": 12,
+    "badge": "1",
+    "title": "Comece com um valor que caiba no orçamento",
+    "sub": "o hábito de guardar importa mais que o valor"
+   },
+   {
+    "dur": 10,
+    "badge": "2",
+    "title": "Separe logo que o dinheiro entrar",
+    "sub": "em um lugar à parte, sem misturar com os gastos"
+   },
+   {
+    "dur": 6,
+    "title": "Salva e comenta: qual imprevisto pesa mais?",
+    "size": 80
+   }
+  ]
+ },
+ {
+  "id": "l2-07-negociar-4-perguntas",
+  "cards": [
+   {
+    "dur": 3,
+    "title": "Vai negociar dívida? Pergunte isso antes",
+    "size": 88
+   },
+   {
+    "dur": 9,
+    "title": "Primeira: qual é o valor total?",
+    "sub": "com todos os encargos. Segunda: como ele foi calculado?"
+   },
+   {
+    "dur": 12,
+    "badge": "3",
+    "title": "Terceira: prazo e data de cada parcela?",
+    "sub": "Quarta: o acordo fica por escrito antes do pagamento?"
+   },
+   {
+    "dur": 10,
+    "title": "Resposta confusa? Peça tudo por escrito",
+    "sub": "e não aceite no calor do momento"
+   },
+   {
+    "dur": 6,
+    "title": "Salva e comenta: qual pergunta nunca fez?",
+    "size": 80
+   }
+  ]
+ },
+ {
+  "id": "l2-08-dia-do-pagamento",
+  "cards": [
+   {
+    "dur": 3,
+    "title": "Caiu o salário? Faça isso hoje."
+   },
+   {
+    "dur": 9,
+    "badge": "1",
+    "title": "Separe as contas que vencem logo",
+    "sub": "aluguel, luz e água vêm antes de qualquer compra"
+   },
+   {
+    "dur": 10,
+    "badge": "2",
+    "title": "Reserve o valor das contas fixas",
+    "sub": "logo no início, antes de gastar"
+   },
+   {
+    "dur": 9,
+    "badge": "3",
+    "title": "Anote entradas e saídas",
+    "sub": "assim fica mais fácil ver para onde o dinheiro vai"
+   },
+   {
+    "dur": 7,
+    "title": "Me Poupe!, de Nathalia Arcuri",
+    "sub": "para aprofundar · não é milagre"
+   },
+   {
+    "dur": 6,
+    "title": "Link de afiliado",
+    "sub": "posso receber comissão · link na bio",
+    "note": "Link de afiliado — posso receber comissão · #publi"
+   }
+  ]
+ },
+ {
+  "id": "l2-09-compra-por-impulso",
+  "cards": [
+   {
+    "dur": 3,
+    "title": "Quer comprar agora? Espere 48 horas."
+   },
+   {
+    "dur": 9,
+    "badge": "1",
+    "title": "Anote o item e o valor",
+    "sub": "e espere 48 horas antes de pagar"
+   },
+   {
+    "dur": 9,
+    "badge": "2",
+    "title": "Veja se a vontade continua",
+    "sub": "se continuar e couber, aí decida"
+   },
+   {
+    "dur": 9,
+    "badge": "3",
+    "title": "Decida com calma, sem culpa",
+    "sub": "a pausa dá espaço para a decisão"
+   },
+   {
+    "dur": 6,
+    "title": "Salve e comente",
+    "sub": "qual compra você vai pausar?"
+   }
+  ]
+ },
+ {
+  "id": "l2-10-reuniao-financeira-casal",
+  "cards": [
+   {
+    "dur": 3,
+    "title": "Dinheiro a dois? Faça esta reunião."
+   },
+   {
+    "dur": 9,
+    "badge": "1",
+    "title": "Marquem 15 minutos",
+    "sub": "sem celular e sem cobrança"
+   },
+   {
+    "dur": 9,
+    "badge": "2",
+    "title": "Minutos 1 a 5: as contas",
+    "sub": "o que entra, o que sai e quais datas vencem"
+   },
+   {
+    "dur": 8,
+    "badge": "3",
+    "title": "Minutos 6 a 10: uma meta",
+    "sub": "pequena, e cada um fala sem interromper"
+   },
+   {
+    "dur": 6,
+    "title": "Minutos 11 a 15: próximos passos",
+    "sub": "combinem a próxima reunião e quem anota"
+   },
+   {
+    "dur": 9,
+    "title": "Casais Inteligentes Enriquecem Juntos",
+    "sub": "Gustavo Cerbasi · para aprofundar · link na bio",
+    "note": "Link de afiliado — posso receber comissão · #publi"
+   }
+  ]
+ },
+ {
+  "id": "l2-11-metodo-envelopes",
+  "cards": [
+   {
+    "dur": 3,
+    "title": "Quer um método simples?",
+    "sub": "Use envelopes no celular."
+   },
+   {
+    "dur": 9,
+    "badge": "1",
+    "title": "Um envelope por categoria",
+    "sub": "moradia, alimentação, transporte, lazer"
+   },
+   {
+    "dur": 9,
+    "badge": "2",
+    "title": "Divida cada entrada",
+    "sub": "cada real tem um destino"
+   },
+   {
+    "dur": 9,
+    "badge": "3",
+    "title": "Confira antes de gastar",
+    "sub": "se acabou, decida antes de tirar de outro"
+   },
+   {
+    "dur": 7,
+    "title": "Teste por um mês",
+    "sub": "salve e comente: quais envelopes você criaria?"
+   }
+  ]
+ },
+ {
+  "id": "l2-12-erros-primeira-vez",
+  "cards": [
+   {
+    "dur": 3,
+    "title": "Vai se organizar? Evite estes erros."
+   },
+   {
+    "dur": 9,
+    "badge": "1",
+    "title": "Querer controlar tudo no dia 1",
+    "sub": "comece pelo básico, com poucas categorias"
+   },
+   {
+    "dur": 9,
+    "badge": "2",
+    "title": "Desistir após uma semana ruim",
+    "sub": "um mês errado não apaga o aprendizado"
+   },
+   {
+    "dur": 9,
+    "badge": "3",
+    "title": "Ignorar contas fixas e datas",
+    "sub": "são o ponto de partida mais simples"
+   },
+   {
+    "dur": 7,
+    "title": "Me Poupe!, de Nathalia Arcuri",
+    "sub": "para aprofundar · não é milagre"
+   },
+   {
+    "dur": 6,
+    "title": "Link de afiliado",
+    "sub": "posso receber comissão · link na bio",
+    "note": "Link de afiliado — posso receber comissão · #publi"
+   }
+  ]
+ },
+ {
+  "id": "l2-13-mercado-4-habitos",
+  "cards": [
+   {
+    "dur": 3,
+    "title": "Mercado caro? Teste estes 4 hábitos."
+   },
+   {
+    "dur": 9,
+    "badge": "1",
+    "title": "Faça uma lista antes de sair",
+    "sub": "escreva o que você já sabe que precisa"
+   },
+   {
+    "dur": 9,
+    "badge": "2",
+    "title": "Compare o preço por quilo ou unidade",
+    "sub": "a embalagem maior nem sempre sai mais barata"
+   },
+   {
+    "dur": 9,
+    "badge": "3",
+    "title": "Vá com um valor definido",
+    "sub": "ter um limite ajuda a decidir na hora"
+   },
+   {
+    "dur": 7,
+    "badge": "4",
+    "title": "Não vá com fome",
+    "sub": "comente qual você vai testar primeiro"
+   }
+  ]
+ },
+ {
+  "id": "l2-14-primeira-meta-casal",
+  "cards": [
+   {
+    "dur": 3,
+    "title": "Primeira meta do casal? Comece pequeno."
+   },
+   {
+    "dur": 9,
+    "badge": "1",
+    "title": "Escolham algo que os dois entendam",
+    "sub": "pode ser juntar para um passeio ou algo pequeno",
+    "note": "Isso não é recomendação de investimento."
+   },
+   {
+    "dur": 9,
+    "badge": "2",
+    "title": "Caiba no orçamento de hoje",
+    "sub": "se não couber, deixe a meta menor"
+   },
+   {
+    "dur": 9,
+    "badge": "3",
+    "title": "Cada um escreve o que espera",
+    "sub": "depois, vejam se é possível neste mês"
+   },
+   {
+    "dur": 7,
+    "title": "Casais Inteligentes Enriquecem Juntos",
+    "sub": "Gustavo Cerbasi · para aprofundar"
+   },
+   {
+    "dur": 6,
+    "title": "Link de afiliado",
+    "sub": "posso receber comissão · link na bio",
+    "note": "Link de afiliado — posso receber comissão · #publi"
+   }
+  ]
+ }
+]
