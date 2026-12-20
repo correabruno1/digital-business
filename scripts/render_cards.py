@@ -4,8 +4,10 @@ Uso:
   python scripts/render_cards.py brand                      -> workspace/brand/*.png
   python scripts/render_cards.py video <spec.json> <saida>  -> um .mp4 por vídeo do spec
 
-Requer: Pillow e ffmpeg. Vídeos saem sem narração: a voz é gravada no editor do
-TikTok/YouTube (narração) seguindo o roteiro da peça.
+Requer: Pillow e ffmpeg. Narração automática opcional: se um cartão tiver "fala",
+a voz é gerada com Piper (pt_BR-faber-medium, gratuito/offline) e a duração do cartão
+passa a ser max(dur, duração da fala + 0,5 s). Sem "fala", o cartão fica em silêncio.
+Modelo de voz: ~/.local/share/piper/pt_BR-faber-medium.onnx (ou PIPER_VOICE).
 """
 import json, os, subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFont
@@ -109,22 +111,48 @@ def card(path, c):
     im.save(path)
 
 
+VOICE = os.environ.get("PIPER_VOICE", os.path.expanduser("~/.local/share/piper/pt_BR-faber-medium.onnx"))
+
+
+def speak(text, wav):
+    subprocess.run([sys.executable, "-m", "piper", "-m", VOICE, "-f", wav], input=text.encode("utf-8"),
+                   check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", wav],
+                         capture_output=True, text=True, check=True).stdout
+    return float(out.strip())
+
+
 def video(spec_path, out):
     os.makedirs(out, exist_ok=True)
     specs = json.load(open(spec_path, encoding="utf-8"))
     for v in specs:
         with tempfile.TemporaryDirectory() as tmp:
-            lst = []
+            lst, alst, narrated = [], [], any(c.get("fala") for c in v["cards"])
             for i, c in enumerate(v["cards"]):
                 p = os.path.join(tmp, f"{i:02d}.png")
                 card(p, c)
+                if narrated:
+                    raw, pad = os.path.join(tmp, f"{i:02d}.wav"), os.path.join(tmp, f"{i:02d}p.wav")
+                    if c.get("fala"):
+                        c["dur"] = round(max(c["dur"], speak(c["fala"], raw) + 0.5), 2)
+                        src = ["-i", raw]
+                    else:
+                        src = ["-f", "lavfi", "-i", "anullsrc=r=22050:cl=mono"]
+                    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *src, "-af", f"apad,atrim=0:{c['dur']}",
+                                    "-ar", "44100", "-ac", "2", pad], check=True)
+                    alst.append(f"file '{pad}'")
                 lst.append(f"file '{p}'\nduration {c['dur']}")
             lst.append(f"file '{p}'")  # concat exige repetir o último quadro
             open(os.path.join(tmp, "list.txt"), "w").write("\n".join(lst))
             dst = os.path.join(out, v["id"] + ".mp4")
-            total = sum(c["dur"] for c in v["cards"])
+            total = round(sum(c["dur"] for c in v["cards"]), 2)
+            if narrated:
+                open(os.path.join(tmp, "alist.txt"), "w").write("\n".join(alst))
+                audio = ["-f", "concat", "-safe", "0", "-i", os.path.join(tmp, "alist.txt")]
+            else:
+                audio = ["-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo"]
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(tmp, "list.txt"),
-                            "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-t", str(total),
+                            *audio, "-t", str(total),
                             "-vf", "fps=30,format=yuv420p", "-c:v", "libx264", "-preset", "medium", "-crf", "23",
                             "-c:a", "aac", "-shortest", "-movflags", "+faststart", dst], check=True)
             card(os.path.join(out, v["id"] + "-capa.png"), v["cards"][0])
