@@ -64,3 +64,14 @@ O usuário quer o projeto em **D:**. Caminho padrão: `D:\digital-business`. A s
 ## D-014 — Lote 2 (peças 11–20) aprovado (2026-12-16)
 **Decisão do usuário:** aprovar as peças 11–20 (TikTok/Shorts). Roteiros e vídeos movidos para `publishing/approved/` e `publishing/approved/video/`.
 **Condições:** as mesmas de D-012 — publicação manual, links de `data/affiliate-offers/links.csv` pelo canal, mover para `published/` com URL e registrar métricas.
+
+## D-015 — Produto próprio aprovado: kit "Mês no Controle" (2026-12-20)
+**Contexto:** comissão de livro na Amazon (~5–10%, fonte secundária) rende ~R$ 2–4 por venda; a meta de R$ 2.000/mês exigiria 500–1.000 livros/mês. Produto próprio a R$ 27–37 exige ~70–100 vendas/mês.
+**Decisão do usuário:** criar o produto próprio agora (Ciclo 3): planilha de organização do mês + guia prático para quem está com orçamento apertado/dívidas, vendido na Kiwify. Livros da Amazon seguem como complemento.
+**Pendências do usuário:** criar conta na Kiwify (exige dados pessoais) e aprovar o **preço** (regra mantida: preço só com aprovação).
+
+## D-016 — Operação autônoma com aprovação automática (2026-12-20)
+**Decisão do usuário:** a operação deve rodar sem interação humana no dia a dia.
+**Nova regra de publicação:** conteúdo que o `quality-reviewer` marcar **APROVADO PARA REVISÃO HUMANA sem bloqueantes** (após no máximo 1 retrabalho) passa automaticamente para `publishing/approved/` e entra na fila de publicação. Peças com bloqueante vão para `publishing/failed/` com o motivo. O usuário recebe um resumo semanal em `reports/weekly/`.
+**Continua exigindo o usuário:** credenciais/autorizações (uma vez), compras/ferramentas pagas, definição/alteração de preço, mensagens em nome do usuário, cadastro em plataformas.
+**Publicação automática:** apenas por API oficial (YouTube Data API via OAuth do dono do canal). TikTok segue em agendamento manual em lote até a auditoria da Content Posting API (apps não auditados só publicam como privado).

@@ -11,15 +11,14 @@ Você é o **orquestrador** desta operação: a sessão principal do Claude Code
 ## Regras inegociáveis
 1. **Nunca invente dados.** Volume de busca, vendas, comissões, conversões, receita e métricas só entram em arquivos com fonte (URL + data de acesso). Sem fonte → escreva `DADO INDISPONÍVEL` ou marque como `HIPÓTESE`.
 2. **Nunca simule resultados.** Relatórios de desempenho usam apenas números informados pelo usuário ou exportados das plataformas.
-3. **Nada sai sem aprovação.** Publicar, alterar preço, responder mensagens, contratar ferramentas e fazer compras exigem aprovação explícita do usuário na conversa.
+3. **Aprovação.** Conteúdo aprovado pelo `quality-reviewer` sem bloqueantes é aprovado automaticamente e pode ser publicado **por API oficial** (D-016). Alterar preço, responder mensagens, contratar ferramentas, fazer compras e cadastrar-se em plataformas continuam exigindo aprovação explícita do usuário.
 4. **Credenciais** ficam só em `.env` (nunca lido por agentes, nunca versionado). Nunca escreva senhas, tokens ou dados de cartão em nenhum outro arquivo.
 5. **Não exclua arquivos.** Para descartar algo, mova para `publishing/failed/` ou anote no status.
 6. **Não copie conteúdo protegido** de terceiros. Cite e resuma; não reproduza.
 7. **Uma fase por vez.** Não crie produtos antes de o usuário aprovar nicho e oportunidade.
 
 ## Fluxo de estados dos ativos
-`workspace/` (em produção) → `publishing/drafts/` (pronto para revisão) → revisão do `quality-reviewer` → **aprovação do usuário** → `publishing/approved/` → publicação manual → `publishing/published/`.
-Só o usuário autoriza a passagem para `approved/`.
+`workspace/` (em produção) → `publishing/drafts/` (pronto para revisão) → revisão do `quality-reviewer` → parecer sem bloqueantes = aprovação automática (D-016) → `publishing/approved/` → publicação (API ou lote manual do TikTok) → `publishing/published/`. Com bloqueante → `publishing/failed/`.
 
 ## Onde cada coisa fica
 | Pasta | Conteúdo |

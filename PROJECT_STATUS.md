@@ -1,23 +1,23 @@
 # Status do projeto
 
-Última atualização: 2026-12-16
+Última atualização: 2026-12-20
 
-## Fase atual: 2 — Validação (nicho aprovado: Finanças domésticas)
+## Fase atual: 3 — Produção do produto próprio + automação (D-015, D-016)
 
 | Fase | Status |
 |---|---|
 | 0. Infraestrutura, agentes, permissões | ✅ Concluída |
 | 1. Descoberta de nichos (Ciclo 1) | ✅ Concluída — nicho escolhido |
-| 2. Validação (oferta afiliada + 10 conteúdos teste) | 🟡 Marca + 4 vídeos prontos (TikTok/YouTube) — links prontos — aguardando publicação |
-| 3. Produção (produto próprio + página + 15–20 peças) | ⏸ Bloqueada |
-| 4. Otimização + automação agendada | ⏸ Bloqueada |
+| 2. Validação (oferta afiliada + 10 conteúdos teste) | ✅ 14 vídeos publicados/agendados pelo usuário (2026-12-20) — métricas pendentes |
+| 3. Produção (produto próprio + página + 15–20 peças) | 🟡 Em andamento — kit Mês no Controle |
+| 4. Otimização + automação agendada | 🟡 Em andamento — fábrica semanal + publicação YouTube por API |
 
 ## Aprovações do usuário
 | Item | Status |
 |---|---|
 | Nicho escolhido | ✅ Finanças domésticas / sair das dívidas (2026-12-16) |
 | Oferta afiliada | ✅ Me Poupe! + Equilíbrio Financeiro (condicional) + Casais Inteligentes (D-011) |
-| Ideia de produto próprio | ⏳ pendente |
+| Ideia de produto próprio | ✅ Kit Mês no Controle (planilha + guia) — D-015 |
 | Preço do produto | ⏳ pendente |
 | Liberação de publicação | ✅ Peças 01–08 (D-012) e 11–20 (D-014); 09–10 pendentes da turma do curso |
 
@@ -38,3 +38,4 @@ Usuário: seguir `publishing/GUIA-PUBLICACAO-LOTE1.md` — (1) TikTok conta come
 - 2026-12-16 — Marca Vitrin3 Inteligente: kit visual, 4 vídeos (01, 02, 04, 05), guia de publicação, declaração da Amazon nas legendas (D-013). Instagram e Pinterest (03, 06, 07, 08) aguardam criação das contas.
 - 2026-12-16 — IDs de rastreamento recebidos: TikTok `achadinhostt-20`, YouTube `achadinhosyt-20`, reserva `vitrin3inteli-20`. 4 links gerados.
 - 2026-12-16 — Lote 2 (peças 11–20, TikTok/Shorts): brief, 10 rascunhos + 10 vídeos em `publishing/drafts/` e `publishing/drafts/video/`; revisão sem bloqueantes, ajustes aplicados em 1 retrabalho (`reports/daily/2026-12-16-revisao-conteudos-lote2.md`). Aprovado pelo usuário (D-014).
+- 2026-12-20 — Usuário publicou/agendou os vídeos dos lotes 1 e 2 e criou as contas. Aprovou produto próprio (D-015) e operação autônoma com aprovação automática pelo revisor (D-016).
