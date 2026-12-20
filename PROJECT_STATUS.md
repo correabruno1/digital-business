@@ -9,8 +9,8 @@
 | 0. Infraestrutura, agentes, permissões | ✅ Concluída |
 | 1. Descoberta de nichos (Ciclo 1) | ✅ Concluída — nicho escolhido |
 | 2. Validação (oferta afiliada + 10 conteúdos teste) | ✅ 14 vídeos publicados/agendados pelo usuário (2026-12-20) — métricas pendentes |
-| 3. Produção (produto próprio + página + 15–20 peças) | 🟡 Em andamento — kit Mês no Controle |
-| 4. Otimização + automação agendada | 🟡 Em andamento — fábrica semanal + publicação YouTube por API |
+| 3. Produção (produto próprio + página + 15–20 peças) | 🟡 Produto pronto e revisado (v0.2.1) — aguardando preço e cadastro na Kiwify |
+| 4. Otimização + automação agendada | 🟡 Ciclo semanal agendado (domingos 19h17) · publicação YouTube pronta, aguardando autorização |
 
 ## Aprovações do usuário
 | Item | Status |
@@ -25,7 +25,12 @@
 R$ 0,00 (nenhuma venda registrada). Meta: R$ 2.000/mês.
 
 ## Próxima ação
-Usuário: seguir `publishing/GUIA-PUBLICACAO-LOTE1.md` — (1) TikTok conta comercial + foto/bio; YouTube foto/banner/descrição; (2) ✅ links gerados em `data/affiliate-offers/links.csv` (TikTok achadinhostt-20, YouTube achadinhosyt-20) — testar cada link no navegador; (3) narrar e publicar na ordem do guia; (4) registrar URLs e, após 7 dias, métricas.
+**Usuário (uma vez):**
+1. Aprovar o **preço** do Mês no Controle (sugestão R$ 29,90; faixa R$ 27–37 — `workspace/sales-pages/mes-no-controle/oferta.md`).
+2. Criar conta na **Kiwify**, cadastrar o produto com os textos de `workspace/sales-pages/mes-no-controle/kiwify-cadastro.md` e os arquivos de `workspace/products/mes-no-controle/entrega/`; informar o **link de checkout** ao orquestrador.
+3. Ligar a **publicação automática do YouTube**: `publishing/SETUP-YOUTUBE-AUTOMATICO.md` (~15 min).
+4. TikTok: 1x por semana/mês, subir o lote listado em `publishing/tiktok/`.
+**Link de venda do produto:** (vazio — preencher quando a Kiwify estiver no ar)
 
 ## Histórico
 - 2026-12-16 — Estrutura criada; 7 agentes; skill `discover-niches`; permissões; briefing da 1ª pesquisa. Testes de validação executados (ver README › Testes).
@@ -39,3 +44,4 @@ Usuário: seguir `publishing/GUIA-PUBLICACAO-LOTE1.md` — (1) TikTok conta come
 - 2026-12-16 — IDs de rastreamento recebidos: TikTok `achadinhostt-20`, YouTube `achadinhosyt-20`, reserva `vitrin3inteli-20`. 4 links gerados.
 - 2026-12-16 — Lote 2 (peças 11–20, TikTok/Shorts): brief, 10 rascunhos + 10 vídeos em `publishing/drafts/` e `publishing/drafts/video/`; revisão sem bloqueantes, ajustes aplicados em 1 retrabalho (`reports/daily/2026-12-16-revisao-conteudos-lote2.md`). Aprovado pelo usuário (D-014).
 - 2026-12-20 — Usuário publicou/agendou os vídeos dos lotes 1 e 2 e criou as contas. Aprovou produto próprio (D-015) e operação autônoma com aprovação automática pelo revisor (D-016).
+- 2026-12-20 — Produto Mês no Controle v0.2.1 (planilha 9 abas testada 66/66 + guia PDF 28 p.), página de vendas e textos Kiwify; revisão com 2 bloqueantes corrigidos. Voz automática (Piper) nos vídeos; publicador YouTube (GitHub Actions) pronto; ciclo semanal agendado (domingo 19h17, notificação push).
