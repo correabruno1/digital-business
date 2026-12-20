@@ -464,7 +464,7 @@ PERGUNTAS = [
     ("Quais as datas de cada parcela e como pago (boleto, Pix)? Por canal oficial?", "Sim", "Evitar golpe e atraso"),
     ("O que acontece se eu atrasar uma parcela do acordo?", "Sim", "Conhecer a consequência"),
     ("Posso receber a proposta por escrito antes de pagar?", "Sim", "Ter comprovação"),
-    ("Depois do pagamento, quando a dívida deixa de constar em aberto? Como recebo a quitação?", "Sim", "Garantir o resultado"),
+    ("Depois do pagamento, quando a dívida deixa de constar em aberto? Como recebo a quitação?", "Sim", "Ter prova da quitação"),
     ("Qual é o prazo de validade da proposta?", "Não", "Planejar as 48h"),
     ("Anotei nome do atendente, protocolo, data e hora?", "Sim", "Registro"),
     ("O contato foi por canal oficial (contrato, app ou site oficial)?", "Sim", "Segurança"),

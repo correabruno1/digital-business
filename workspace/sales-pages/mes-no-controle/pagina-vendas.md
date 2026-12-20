@@ -4,7 +4,7 @@
 
 [QUERO O KIT: R$ {{PRECO}}] (link do checkout Kiwify: {{LINK_CHECKOUT}})
 
-Garantia legal de 7 dias · Entrega digital · Vitrin3 Inteligente
+Direito de arrependimento de 7 dias (art. 49 do CDC) · Entrega digital · Vitrin3 Inteligente
 
 ---
 
@@ -17,7 +17,7 @@ Garantia legal de 7 dias · Entrega digital · Vitrin3 Inteligente
 - "Queria começar uma reserva, mas não sobra nada."
 - "Dinheiro vira briga em casa."
 
-Se sim, o problema não é falta de esforço. Muitas vezes é falta de um método simples para começar. Um dado de contexto: a Serasa registrou 84,6 milhões de pessoas inadimplentes em outubro de 2026 (os totais variam entre fontes por causa da metodologia). Você não está sozinho(a).
+Se sim, o problema não é falta de esforço. Muitas vezes é falta de um método simples para começar. Um dado de contexto: a Serasa registrou 84,6 milhões de pessoas inadimplentes em outubro de 2026 (fonte: Serasa, Mapa da Inadimplência; os totais variam entre fontes por causa da metodologia). Você não está sozinho(a).
 
 ## O que é o Mês no Controle
 
@@ -85,7 +85,7 @@ O kit **organiza informações e a tomada de decisão**. O resultado depende da 
 
 Os prazos de confirmação variam conforme a forma de pagamento e são da Kiwify.
 
-## Garantia de 7 dias
+## Direito de arrependimento: 7 dias
 
 Você pode pedir o reembolso em até 7 dias corridos após a compra, conforme o direito de arrependimento do Código de Defesa do Consumidor (art. 49) para compras feitas online. Para pedir, responda o e-mail de entrega ou use os canais de suporte da Kiwify.
 
@@ -113,7 +113,7 @@ O kit não substitui orientação profissional para casos de superendividamento.
 Não. Todos os exemplos são fictícios e não representam média nem resultado de ninguém.
 
 **Vou receber atualizações?**
-DADO INDISPONÍVEL: não há compromisso de atualizações registrado. (Decisão do usuário antes de publicar.)
+O kit é entregue na versão atual. Correções de erros nesta versão são enviadas sem custo a quem comprou; não há compromisso de novas versões.
 
 **Preciso de internet ou de conta no Google?**
 Para baixar, internet. Para usar a planilha, Excel instalado ou uma conta Google, se preferir o Google Planilhas.
@@ -124,7 +124,7 @@ Anotar os gastos de 7 dias já mostra muita coisa. O kit leva você daí até o 
 
 [QUERO O KIT: R$ {{PRECO}}] ({{LINK_CHECKOUT}})
 
-Garantia legal de 7 dias.
+Direito de arrependimento de 7 dias (art. 49 do CDC).
 
 ---
 

@@ -29,7 +29,7 @@ Em `Metas e Reserva`, anote o valor guardado no mês, mesmo que seja pequeno, e 
 **6. Prepare o mês seguinte.**
 Copie a aba `Orçamento do Mês` (clique com o botão direito na aba e escolha "Mover ou copiar" com a opção de criar uma cópia; no Google Planilhas, "Duplicar"). Renomeie com o mês (por exemplo, "Orçamento Abr"), limpe a coluna **Realizado** e ajuste o **Previsto** com o que você aprendeu.
 
-> Dica: se você duplicar a aba, as fórmulas do `Resumo` continuam apontando para a aba original. O `Comece Aqui` explica como trocar a referência, ou você pode simplesmente limpar os valores da mesma aba e guardar uma cópia do arquivo de cada mês.
+> Dica: se você duplicar a aba, as fórmulas do `Resumo` continuam apontando para a aba original. Por isso, para começar um mês novo, salve uma cópia do arquivo com o nome do mês (Arquivo → Salvar como) e, na cópia, apague os valores digitados para recomeçar. Assim você guarda um arquivo por mês.
 
 ### Exemplo fictício
 

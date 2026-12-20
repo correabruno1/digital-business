@@ -18,7 +18,7 @@ Subtítulo sugerido para qualquer opção: "Planilha + guia passo a passo para o
 
 Um método guiado e simples (planilha + guia de 7 módulos) para quem nunca organizou o dinheiro, ou já tentou e desistiu, e quer **enxergar para onde o dinheiro vai, montar um orçamento do mês e organizar contas atrasadas com calma**.
 
-Diferencial frente a planilhas gratuitas e baratas (concorrência de R$ 2 a R$ 50, ver `workspace/research/2026-12-16-nichos.md`, nicho 1): não é só uma grade em branco. Traz método para contas atrasadas (mapa e ordem sugerida), checklist de perguntas ao credor, regra das 48 horas antes de aceitar proposta, e uma aba de exemplo fictício. Foi pensado para pessoas que já desistiram de planilhas grandes: cada aba tem uma tarefa só.
+Diferencial frente a planilhas gratuitas e baratas (concorrência observada de R$ 2 a R$ 50 na pesquisa interna de 2026-12-16, não verificada de novo): não é só uma grade em branco. Traz método para contas atrasadas (mapa e ordem sugerida), checklist de perguntas ao credor, regra das 48 horas antes de aceitar proposta, e uma aba de exemplo fictício. Foi pensado para pessoas que já desistiram de planilhas grandes: cada aba tem uma tarefa só.
 
 Não é: consultoria, investimento, crédito, renegociação feita por nós, nem "limpa nome".
 
@@ -44,7 +44,7 @@ Adultos brasileiros (referência 25 a 45 anos) com orçamento apertado, contas a
 | "Tenho medo de negociar e piorar." | O guia traz perguntas para fazer ao credor e a regra das 48h para decidir com calma. Ele não negocia por você nem recomenda crédito. |
 | "Vai limpar meu nome / tirar das dívidas?" | Não. Nenhuma promessa de quitação, prazo ou limpeza de nome. |
 | "Funciona no celular / Google Planilhas?" | Arquivo .xlsx sem macros, pensado para Excel e Google Planilhas. No celular depende do aplicativo; preencher é mais confortável no computador. (Testar antes de publicar: ver pendências.) |
-| "É confiável? Quem faz?" | Vitrin3 Inteligente, marca nova. Sem depoimentos, por isso a garantia legal de 7 dias e o conteúdo detalhado na página. |
+| "É confiável? Quem faz?" | Vitrin3 Inteligente, marca nova. Sem depoimentos, por isso a direito de arrependimento de 7 dias (art. 49 do CDC) e o conteúdo detalhado na página. |
 | "Minha dívida é grande/complicada." | O kit não substitui orientação profissional. Em superendividamento, procure Procon, Defensoria Pública ou profissional habilitado. |
 
 ## 6. Faixa de preço sugerida

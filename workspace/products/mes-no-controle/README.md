@@ -5,7 +5,7 @@
 ## Público
 Adultos brasileiros (referência: 25 a 45 anos) com orçamento apertado, contas atrasadas ou a sensação de que "o dinheiro some". Pessoas que nunca organizaram as finanças ou que já tentaram e desistiram. Linguagem simples, sem jargão e sem julgamento.
 
-Evidência da dor (fontes em `workspace/research/2026-12-16-nichos.md`, nicho 1): a Serasa registrou 84,6 milhões de inadimplentes em outubro de 2026, e cerca de 48% dos inadimplentes ganham até 1 salário mínimo. Os totais diferem entre fontes por metodologia. Outra dor registrada na pesquisa: dívidas múltiplas e reincidência.
+Evidência da dor (fonte: Serasa, Mapa da Inadimplência, outubro de 2026): a Serasa registrou 84,6 milhões de inadimplentes em outubro de 2026, e cerca de 48% dos inadimplentes ganham até 1 salário mínimo. Os totais diferem entre fontes por metodologia. Outra dor registrada na pesquisa: dívidas múltiplas e reincidência.
 
 ## Dor que o kit resolve
 1. "Não sei para onde meu dinheiro vai."

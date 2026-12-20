@@ -22,3 +22,6 @@
 6. **Revisão humana do trecho de dívidas** (módulos 4 e 5): considerar revisão de um profissional habilitado, pois o tema toca em direitos do consumidor.
 7. **Política de reembolso e suporte:** definir antes da venda.
 8. **Decidir** se a referência a programas oficiais de renegociação deve ser atualizada com fontes datadas antes do lançamento.
+
+## v0.2.1 — 2026-12-20
+- Revisão de qualidade: removido caminho interno de fonte (Serasa agora citada publicamente), corrigida a dica de "novo mês" no módulo 7, pergunta 9 ao credor ("Ter prova da quitação"). PDF e planilha regerados; teste de fórmulas: 66/66, 0 erros.

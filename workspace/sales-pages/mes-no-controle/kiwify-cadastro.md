@@ -22,7 +22,7 @@ Para quem é: quem nunca organizou o dinheiro, quem já desistiu de planilhas gr
 
 O que o kit não é: não promete sair das dívidas, limpar o nome, renda extra nem prazo ou resultado. Não é consultoria financeira, jurídica ou contábil, nem recomendação de investimento ou crédito, e não substitui orientação profissional em casos de superendividamento. Os exemplos são fictícios.
 
-Garantia legal de 7 dias (art. 49 do Código de Defesa do Consumidor). Produto digital, entrega por e-mail e área do comprador.
+Direito de arrependimento de 7 dias (art. 49 do Código de Defesa do Consumidor). Produto digital, entrega por e-mail e área do comprador.
 
 Vitrin3 Inteligente.
 
@@ -60,7 +60,7 @@ Você vai receber:
 - Guia em PDF com 7 módulos, exemplos fictícios e checklists
 - Acesso imediato após a confirmação do pagamento
 
-Garantia legal de 7 dias. Produto digital, sem envio físico.
+Direito de arrependimento de 7 dias (art. 49 do CDC). Produto digital, sem envio físico.
 Material educativo e de organização pessoal; não é consultoria nem recomendação de investimento e não promete resultado.
 
 (Observação: "8 abas de uso" = Comece Aqui, Gastos 7 Dias, Orçamento do Mês, Contas Atrasadas, Perguntas ao Credor, Metas e Reserva, Resumo, Exemplo Preenchido; a aba Listas é de apoio.)

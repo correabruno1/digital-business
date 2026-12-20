@@ -17,7 +17,7 @@ Formato de cada ângulo: gancho, ponte (como o conteúdo leva ao kit), CTA.
 | 7 | Reserva começando pequeno | "Sem sobrar nada? Comece pelo primeiro degrau." | Falar de valor pequeno e constância (sem prometer quanto). Dizer "isso não é recomendação de investimento". Aba Metas e Reserva. | Link na bio / Link no perfil do canal |
 | 8 | Dinheiro a dois | "Como falar de dinheiro em casa sem virar briga." | Dar uma dica do roteiro de conversa; módulo 7, parte 2. | Link na bio / Link no perfil do canal |
 | 9 | Já desisti das planilhas | "Desistiu da planilha? Talvez ela fosse grande demais." | Defender começar pequeno: uma aba, uma tarefa. Mostrar o kit como opção, sem dizer que é a única. | Link na bio / Link no perfil do canal |
-| 10 | Virada de mês | "Fechou o mês? Faça este ritual de 15 minutos." | Descrever o ritual em geral (conferir os números do módulo 7 antes de citar tempo); o kit tem a aba Resumo. | Link na bio / Link no perfil do canal |
+| 10 | Virada de mês | "Fechou o mês? Faça este ritual de 30 minutos." | Descrever o ritual em geral (conferir os números do módulo 7 antes de citar tempo); o kit tem a aba Resumo. | Link na bio / Link no perfil do canal |
 
 ## Notas para o content-factory
 - Os vídeos já publicados cobrem os módulos 1 a 7; estes ângulos reaproveitam o tema, agora com ponte ao kit.

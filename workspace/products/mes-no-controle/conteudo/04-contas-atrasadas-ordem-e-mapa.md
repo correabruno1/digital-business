@@ -5,7 +5,7 @@
 
 ## Antes de começar: respire
 
-Ter contas atrasadas é muito mais comum do que parece. A Serasa registrou 84,6 milhões de pessoas inadimplentes em outubro de 2026 (fonte: Serasa, em `workspace/research/2026-12-16-nichos.md`). Isso não torna o seu problema menor, mas mostra que não é um caso isolado nem motivo para vergonha. O que muda a situação é **trocar o susto por um mapa**.
+Ter contas atrasadas é muito mais comum do que parece. A Serasa registrou 84,6 milhões de pessoas inadimplentes em outubro de 2026 (fonte: Serasa, Mapa da Inadimplência, outubro de 2026). Isso não torna o seu problema menor, mas mostra que não é um caso isolado nem motivo para vergonha. O que muda a situação é **trocar o susto por um mapa**.
 
 Este módulo não promete limpar nome, nem eliminar dívidas em determinado prazo, nem indica qualquer produto financeiro. Ele só organiza as informações e ajuda a decidir **por onde começar a conversa**.
 
