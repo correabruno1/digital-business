@@ -1,0 +1,38 @@
+name: Publicar no YouTube
+
+on:
+  schedule:
+    - cron: "37 21 * * *"   # todo dia ~18:37 (horário de Brasília)
+  workflow_dispatch: {}      # botão "Run workflow" para testar
+
+permissions:
+  contents: write
+
+concurrency:
+  group: youtube-publish
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    if: ${{ vars.YT_ENABLED == 'true' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Publicar próximo vídeo da fila
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: ${{ vars.YT_PRIVACY || 'public' }}
+        run: python scripts/youtube_publish.py
+      - name: Registrar resultado na fila
+        if: always()
+        run: |
+          git config user.name "vitrin3-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add publishing/queue-youtube.csv
+          git diff --cached --quiet || (git commit -m "YouTube: fila atualizada" && git push)
