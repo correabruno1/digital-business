@@ -448,7 +448,7 @@ Para testar, digite os dados do exemplo nas abas de uso (em uma cópia do arquiv
 
 **`Contas Atrasadas`:** `B2 = 3`; `E2 = 3.766,50`; `J2 = 150,00` (só a loja está como "Acordo fechado"); prioridades usadas 2, 1, 2; ordens 2, 1, 3.
 
-**`Orçamento do Mês`** (com a linha 16 automática: `D16 = 150,00` e `E16 = 150,00` digitado): previsto Essencial `J16 = 1.782,90`, Ajustável `J17 = 150,00`, Escolha `J18 = 159,90`, total `J19 = 2.092,80`; realizado Essencial `K16 = 1.801,30`, Ajustável `K17 = 118,00`, Escolha `K18 = 226,70`, total `K19 = 2.146,00`. Fixo previsto `J23 = 1.072,80`, Variável `J24 = 1.020,00`. `B11 = 2.100,00`, `C11 = 2.030,00`. Saldo previsto `J28 = 7,20`; saldo realizado `J29 = −116,00`. `L16 = 88,7%`, `L17 = 5,8%`, `L18 = 11,2%`, `L19 = 105,7%`.
+**`Orçamento do Mês`** (com a linha 16 automática: `D16 = 150,00` e `E16 = 150,00` digitado): previsto Essencial `J16 = 1.782,90`, Ajustável `J17 = 150,00`, Escolha `J18 = 159,90`, total `J19 = 2.092,80`; realizado Essencial `K16 = 1.801,30`, Ajustável `K17 = 118,00`, Escolha `K18 = 226,70`, total `K19 = 2.146,00`. Fixo previsto `J23 = 929,80`, Variável `J24 = 1.163,00` (corrigido na v0.2.0: o texto anterior, 1.072,80 e 1.020,00, não batia com a classificação da própria tabela do Bloco 2). `B11 = 2.100,00`, `C11 = 2.030,00`. Saldo previsto `J28 = 7,20`; saldo realizado `J29 = −116,00`. `L16 = 88,7%`, `L17 = 5,8%`, `L18 = 11,2%`, `L19 = 105,7%`.
 
 **`Perguntas ao Credor`:** E4 = Companhia de energia, F4 = Loja de móveis, G4 = Cartão do banco X, H4 e I4 = (sem dívida).
 

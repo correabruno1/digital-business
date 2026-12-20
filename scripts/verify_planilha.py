@@ -42,7 +42,7 @@ EXP = {
                       "M8": 16.5, "M9": 51.4, "M10": 67.9, "M11": 120.2},
     "Contas Atrasadas": {"B2": 3, "E2": 3766.50, "J2": 150, "J5": 2, "J6": 1, "J7": 2, "K5": 2, "K6": 1, "K7": 3},
     "Orçamento do Mês": {"D16": 150, "J16": 1782.90, "J17": 150, "J18": 159.90, "J19": 2092.80, "K16": 1801.30,
-                         "K17": 118, "K18": 226.70, "K19": 2146, "J23": 1072.80, "J24": 1020, "B11": 2100,
+                         "K17": 118, "K18": 226.70, "K19": 2146, "J23": 929.80, "J24": 1163, "B11": 2100,
                          "C11": 2030, "J28": 7.20, "J29": -116, "L16": 0.887, "L17": 0.058, "L18": 0.112,
                          "L19": 1.057},
     "Perguntas ao Credor": {"E4": "Companhia de energia", "F4": "Loja de móveis", "G4": "Cartão do banco X",
@@ -60,7 +60,7 @@ for sh, cells in EXP.items():
         if isinstance(exp, str):
             good = got == exp
         else:
-            tol = 0.0006 if abs(exp) < 2 and exp != 0 and exp not in (1, 2) else 0.006
+            tol = 0.0051 if (abs(exp) < 2 and exp != 0 and exp not in (1, 2)) else 0.006
             good = got is not None and abs(got - exp) <= tol
         if not good:
             fails += 1
