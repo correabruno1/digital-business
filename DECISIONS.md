@@ -75,3 +75,12 @@ O usuário quer o projeto em **D:**. Caminho padrão: `D:\digital-business`. A s
 **Nova regra de publicação:** conteúdo que o `quality-reviewer` marcar **APROVADO PARA REVISÃO HUMANA sem bloqueantes** (após no máximo 1 retrabalho) passa automaticamente para `publishing/approved/` e entra na fila de publicação. Peças com bloqueante vão para `publishing/failed/` com o motivo. O usuário recebe um resumo semanal em `reports/weekly/`.
 **Continua exigindo o usuário:** credenciais/autorizações (uma vez), compras/ferramentas pagas, definição/alteração de preço, mensagens em nome do usuário, cadastro em plataformas.
 **Publicação automática:** apenas por API oficial (YouTube Data API via OAuth do dono do canal). TikTok segue em agendamento manual em lote até a auditoria da Content Posting API (apps não auditados só publicam como privado).
+
+## D-017 — Preço do Mês no Controle: R$ 29,90 (2026-12-21)
+**Decisão do usuário:** preço de lançamento R$ 29,90 (faixa analisada R$ 27–37, `oferta.md`).
+**Conta (HIPÓTESE de taxa, fonte secundária — conferir no painel Kiwify):** 8,99% + R$ 2,49 → ~R$ 24,72 líquidos por venda → ~81 vendas/mês para R$ 2.000.
+**Mudanças de preço** (testes R$ 24,90 / R$ 34,90) só com nova aprovação explícita.
+
+## D-018 — Modelo de voz versionado no repositório (2026-12-21)
+**Contexto:** o primeiro ciclo semanal agendado (2026-12-20) falhou no setup: o Hugging Face redirecionou o download da voz para um CDN não liberado (`us.gcp.cdn.hf.co`), e o script de setup abortou a sessão.
+**Decisão:** guardar `pt_BR-faber-medium.onnx` (~63 MB, licença do modelo Piper/rhasspy) em `assets/voices/`; `render_cards.py` usa esse arquivo por padrão. O setup do ambiente só instala `piper-tts` e nunca bloqueia a sessão. Sem voz, os vídeos saem sem narração e o relatório registra isso.

@@ -9,7 +9,7 @@ Rode do começo ao fim **sem pedir confirmação**: o usuário autorizou (D-016)
 
 ## 0. Preparar
 1. Estar na raiz do repositório `correabruno1/digital-business` (se não houver clone: `git clone https://github.com/correabruno1/digital-business`). `git pull`.
-2. Conferir a voz: `~/.local/share/piper/pt_BR-faber-medium.onnx` existe e `python3 -m piper` funciona. Se faltar, siga o setup do ambiente (pip install piper-tts + download do modelo). Se a voz não estiver disponível, gere os vídeos **sem** `fala` e registre isso no relatório.
+2. Conferir a voz: o modelo está no repositório (`assets/voices/pt_BR-faber-medium.onnx`) e `python3 -m piper --help` funciona. Se o pacote faltar, `pip install piper-tts`. Se a voz não estiver disponível, gere os vídeos **sem** `fala` e registre isso no relatório.
 3. Ler `PROJECT_STATUS.md`, `DECISIONS.md` (últimas 5), `publishing/queue-youtube.csv`, `data/analytics/*.csv`, `publishing/published/`.
 4. Semana: `AAAA-Www` (ISO). Próximo número de peça = maior NN existente em `publishing/` + 1.
 

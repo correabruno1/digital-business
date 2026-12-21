@@ -49,7 +49,7 @@ Adultos brasileiros (referência 25 a 45 anos) com orçamento apertado, contas a
 
 ## 6. Faixa de preço sugerida
 
-**Faixa recomendada: R$ 27 a R$ 37. Ponto sugerido para o primeiro teste: R$ 29,90.**
+**Preço aprovado pelo usuário em 2026-12-21: R$ 29,90 (D-017).** Faixa analisada: R$ 27 a R$ 37.
 
 Justificativa:
 - A concorrência registrada vai de R$ 2 a R$ 50 e há modelos gratuitos (pesquisa, nicho 1). Abaixo de R$ 19 a taxa fixa da Kiwify consome uma fatia grande e exige muito mais vendas. Acima de R$ 37 ainda cabe, mas é preço de risco para marca sem prova social, público de renda apertada e compra por impulso via vídeo curto.

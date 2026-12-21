@@ -73,7 +73,7 @@ Pasta: `/home/user/digital-business/workspace/products/mes-no-controle/`
 Antes de enviar, conferir que os dois existem, abrem, e que as fórmulas da planilha batem com "Resultados esperados do exemplo" de `templates/planilha-spec.md`. Se algum não existir ainda, não cadastrar o produto.
 
 ## Checklist de cadastro (para o usuário)
-- [ ] Decidir o preço (ver oferta.md, faixa R$ 27 a R$ 37).
+- [x] Preço aprovado: **R$ 29,90** (D-017).
 - [ ] Confirmar taxas e garantia na Kiwify oficial.
 - [ ] Definir e-mail de suporte.
 - [ ] Revisão do quality-reviewer.

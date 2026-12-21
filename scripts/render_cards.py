@@ -7,7 +7,7 @@ Uso:
 Requer: Pillow e ffmpeg. Narração automática opcional: se um cartão tiver "fala",
 a voz é gerada com Piper (pt_BR-faber-medium, gratuito/offline) e a duração do cartão
 passa a ser max(dur, duração da fala + 0,5 s). Sem "fala", o cartão fica em silêncio.
-Modelo de voz: ~/.local/share/piper/pt_BR-faber-medium.onnx (ou PIPER_VOICE).
+Modelo de voz: assets/voices/pt_BR-faber-medium.onnx no repositório (ou PIPER_VOICE).
 """
 import json, os, subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFont
@@ -111,7 +111,8 @@ def card(path, c):
     im.save(path)
 
 
-VOICE = os.environ.get("PIPER_VOICE", os.path.expanduser("~/.local/share/piper/pt_BR-faber-medium.onnx"))
+_REPO_VOICE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "voices", "pt_BR-faber-medium.onnx")
+VOICE = os.environ.get("PIPER_VOICE") or (_REPO_VOICE if os.path.exists(_REPO_VOICE) else os.path.expanduser("~/.local/share/piper/pt_BR-faber-medium.onnx"))
 
 
 def speak(text, wav):

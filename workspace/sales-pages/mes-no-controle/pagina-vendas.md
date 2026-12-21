@@ -2,7 +2,7 @@
 
 **Mês no Controle: planilha + guia de 7 módulos para ver seus gastos, montar o orçamento do mês e organizar as contas atrasadas, sem jargão e sem julgamento.**
 
-[QUERO O KIT: R$ {{PRECO}}] (link do checkout Kiwify: {{LINK_CHECKOUT}})
+[QUERO O KIT: R$ 29,90] (link do checkout Kiwify: {{LINK_CHECKOUT}})
 
 Direito de arrependimento de 7 dias (art. 49 do CDC) · Entrega digital · Vitrin3 Inteligente
 
@@ -122,7 +122,7 @@ Para baixar, internet. Para usar a planilha, Excel instalado ou uma conta Google
 
 Anotar os gastos de 7 dias já mostra muita coisa. O kit leva você daí até o orçamento do mês e ao mapa das contas atrasadas, no seu ritmo.
 
-[QUERO O KIT: R$ {{PRECO}}] ({{LINK_CHECKOUT}})
+[QUERO O KIT: R$ 29,90] ({{LINK_CHECKOUT}})
 
 Direito de arrependimento de 7 dias (art. 49 do CDC).
 
