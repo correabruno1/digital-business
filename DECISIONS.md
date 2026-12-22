@@ -171,3 +171,9 @@ O usuário quer o projeto em **D:**. Caminho padrão: `D:\digital-business`. A s
 ## D-035 — Série da Rafa em massinha 2D e voz gratuita (2026-12-22)
 - Pedido do usuário: custo zero; produzir os três na ordem e entregar ao publisher. Como: `scripts/serie_rafa.py`, voz Kokoro (Apache 2.0, https://huggingface.co/hexgrad/Kokoro-82M, acesso 2026-12-22).
 - A voz substituiria o Mário (ElevenLabs Free não tem licença comercial). Só vale depois de o usuário ouvir e aprovar.
+
+## D-036 — A main do GitHub segue a linha atual (2026-12-22)
+- Decisão do usuário: "só quero atualizar ali do jeito que tá… é seguir essa linha mesmo". A main do GitHub tinha 11 commits de outra linha (16 a 21/12: produto Mês no Controle, publicação automática no YouTube por GitHub Actions, aprovação automática D-015 a D-018).
+- Como: merge com a estratégia "ours" (sem force push). Os commits remotos ficam no histórico do Git, mas os arquivos deles saíram da main, inclusive `.github/workflows/youtube-publish.yml`. Para consultar: `git show a55efc5`.
+- Vale a linha atual: Kit Negocie Sem Golpe, série da Rafa, aprovação do usuário antes de publicar, publicação pelo agente `publisher` no Chrome.
+- Repositório vai ficar privado; o usuário vai adicionar outro desenvolvedor depois.
