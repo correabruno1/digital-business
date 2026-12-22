@@ -1,0 +1,133 @@
+{
+ "id": "historia-quem-liga-mais",
+ "rodape": "História fictícia · material educativo",
+ "contador_divida": "1º: QUEM LIGA MAIS",
+ "palavras_perigo": [
+  "atrasado",
+  "encargo"
+ ],
+ "vozes": {
+  "narrador": "Mário",
+  "pensamento": "Mário",
+  "esposa": "Luciana Cadar"
+ },
+ "cenas": [
+  {
+   "cena": "chamadas",
+   "dur": 3,
+   "modo": "noite",
+   "cam": {"z": [1.0, 1.08], "c": [540, 960]},
+   "falas": [
+    {"voz": "narrador", "texto": "Quem liga mais leva seu dinheiro primeiro."}
+   ],
+   "sfx": [[0.05, "toque"], [0.4, "toque"], [0.75, "toque"], [1.1, "toque"], [1.45, "toque"], [1.8, "toque"]]
+  },
+  {
+   "cena": "cartao",
+   "dur": 5,
+   "modo": "noite",
+   "cam": {"z": [1.0, 1.1], "c": [540, 900]},
+   "falas": [
+    {"voz": "narrador", "texto": "O cartão da loja tá oito meses atrasado, e o telefone não para."}
+   ],
+   "sfx": [[2.7, "coracao"], [3.5, "coracao"], [4.3, "coracao"]],
+   "piscar_divida": true
+  },
+  {
+   "cena": "olhos",
+   "dur": 8,
+   "modo": "noite",
+   "cam": {"z": [1.0, 1.08], "c": [540, 760]},
+   "falas": [
+    {"voz": "narrador", "texto": "Dia cinco, você pagou a loja pra ela parar. Dia dezoito, cadê o da luz?"},
+    {"voz": "pensamento", "texto": "Semana que vem eu vejo.", "pausa_antes": 0.3}
+   ],
+   "sfx": [[0.3, "grave"], [1.3, "tique"], [2.3, "tique"], [3.3, "tique"]]
+  },
+  {
+   "cena": "varanda",
+   "dur": 6,
+   "modo": "noite",
+   "cam": {"z": [1.0, 1.25], "c": [540, 1300]},
+   "falas": [
+    {"voz": "narrador", "texto": "Não é falta de vontade. Quem cobra mais alto passou na frente."}
+   ],
+   "sfx": [[1.5, "carro"]]
+  },
+  {
+   "cena": "mesa-planilha",
+   "dur": 9,
+   "modo": "quente",
+   "cam": {"z": [1.0, 1.0], "c": [540, 960]},
+   "topo": [[0, "1º: QUEM LIGA MAIS"], [4.8, "1º: O QUE NÃO PODE PARAR"]],
+   "falas": [
+    {"voz": "esposa", "texto": "Amor, o que não pode parar aqui em casa?", "pausa_antes": 1.0},
+    {"voz": "narrador", "texto": "Aluguel, luz, água e gás vêm primeiro. Depois, o que cresce rápido. Loja, depois."}
+   ],
+   "sfx": [[4.8, "plim"]],
+   "trilha": true
+  },
+  {
+   "cena": "manha",
+   "dur": 5,
+   "modo": "manha",
+   "cam": {"z": [1.0, 1.06], "c": [540, 900]},
+   "topo": "1º: O QUE NÃO PODE PARAR",
+   "falas": [
+    {"voz": "narrador", "texto": "Tira o essencial e uma margem pra imprevisto. Parcela só sai do que sobra."}
+   ],
+   "sfx": [[3.5, "pop"]],
+   "trilha": true
+  },
+  {
+   "cena": "app",
+   "dur": 8.5,
+   "modo": "manha",
+   "cam": {"z": [1.0, 1.1], "c": [700, 1000]},
+   "topo": "1º: O QUE NÃO PODE PARAR",
+   "falas": [
+    {"voz": "narrador", "texto": "Pra loja, pede as opções por escrito. Se não couber, não fecha. A dívida continua, e pode juntar encargo."}
+   ],
+   "sfx": [[3.4, "pop"]],
+   "trilha": true
+  },
+  {
+   "cena": "chamadas",
+   "dur": 4.5,
+   "modo": "noite",
+   "cam": {"z": [1.08, 1.0], "c": [540, 960]},
+   "topo": "1º: O QUE NÃO PODE PARAR",
+   "falas": [
+    {"voz": "narrador", "texto": "O telefone pode tocar. Mas não escolhe mais a ordem."}
+   ],
+   "sfx": [[0.05, "toque"], [0.4, "toque"], [0.75, "toque"]],
+   "trilha": true
+  },
+  {
+   "cena": "kit2",
+   "dur": 7,
+   "modo": "manha",
+   "cam": {"z": [1.0, 1.0], "c": [540, 960]},
+   "topo": "1º: O QUE NÃO PODE PARAR",
+   "kit_titulo": "KIT NEGOCIE SEM GOLPE · PDF + PLANILHA",
+   "kit_itens": ["Ordem de prioridade", "Modelos de mensagem", "Planilha simuladora"],
+   "falas": [
+    {"voz": "narrador", "texto": "Essa ordem, as mensagens e a planilha tão no Kit Negocie Sem Golpe. Link no perfil."}
+   ],
+   "sfx": [[0.1, "pop"]],
+   "trilha": true
+  },
+  {
+   "cena": "ombro",
+   "dur": 6,
+   "modo": "quente",
+   "cam": {"z": [1.1, 1.0], "c": [540, 900]},
+   "topo": "O QUE VOCÊ NEGOCIA PRIMEIRO?",
+   "falas": [
+    {"voz": "narrador", "texto": "E você negocia primeiro o quê? Quem liga mais, ou o que não pode parar? Comenta."}
+   ],
+   "sfx": [],
+   "trilha": true
+  }
+ ]
+}

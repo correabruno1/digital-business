@@ -1,0 +1,375 @@
+{
+ "id": "historia-acordo-nao-coube",
+ "rodape": "História fictícia · material educativo",
+ "contador_divida": null,
+ "palavras_perigo": [
+  "cancelado"
+ ],
+ "vozes": {
+  "narrador": "Mário",
+  "atendente": "feminina animada",
+  "esposa": "feminina cansada",
+  "notificacao": "fria/neutra"
+ },
+ "cenas": [
+  {
+   "cena": "sofa",
+   "dur": 3,
+   "modo": "manha",
+   "cam": {
+    "z": [
+     1.25,
+     1.0
+    ],
+    "c": [
+     540,
+     800
+    ]
+   },
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "Você fechou o acordo. Achou que tinha resolvido."
+    }
+   ],
+   "sfx": [
+    [
+     0.15,
+     "plim"
+    ]
+   ]
+  },
+  {
+   "cena": "flash-ligacao",
+   "dur": 6,
+   "modo": "quente",
+   "cam": {
+    "z": [
+     1.0,
+     1.0
+    ],
+    "c": [
+     540,
+     960
+    ]
+   },
+   "falas": [
+    {
+     "voz": "atendente",
+     "texto": "Doze vezes de duzentos e oitenta, é a melhor condição, só hoje!"
+    },
+    {
+     "voz": "narrador",
+     "texto": "Você disse sim."
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     "espera"
+    ]
+   ]
+  },
+  {
+   "cena": "calendario",
+   "dur": 8,
+   "modo": "manha",
+   "cam": {
+    "z": [
+     1.0,
+     1.0
+    ],
+    "c": [
+     540,
+     960
+    ]
+   },
+   "topo": "PARCELA: R$ 280",
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "Primeiro mês, pagou. Segundo, pagou atrasado. No terceiro, a parcela venceu no mesmo dia da luz e do gás."
+    }
+   ],
+   "sfx": [
+    [
+     2.6,
+     "pagina"
+    ],
+    [
+     5.3,
+     "pagina"
+    ],
+    [
+     0.3,
+     "tique"
+    ],
+    [
+     1.02,
+     "tique"
+    ],
+    [
+     1.68,
+     "tique"
+    ],
+    [
+     2.28,
+     "tique"
+    ],
+    [
+     2.82,
+     "tique"
+    ],
+    [
+     3.3,
+     "tique"
+    ],
+    [
+     3.72,
+     "tique"
+    ],
+    [
+     4.08,
+     "tique"
+    ],
+    [
+     4.38,
+     "tique"
+    ],
+    [
+     4.62,
+     "tique"
+    ]
+   ]
+  },
+  {
+   "cena": "notif-esposa",
+   "dur": 6,
+   "modo": "noite",
+   "cam": {
+    "z": [
+     1.0,
+     1.04
+    ],
+    "c": [
+     540,
+     960
+    ]
+   },
+   "topo": "PARCELA: R$ 280",
+   "falas": [
+    {
+     "voz": "notificacao",
+     "texto": "Acordo cancelado por falta de pagamento."
+    },
+    {
+     "voz": "esposa",
+     "texto": "De novo, amor?",
+     "pausa_antes": 1.0
+    }
+   ],
+   "silencio_antes_da_fala": 1,
+   "sfx": [
+    [
+     0.1,
+     "notif"
+    ]
+   ],
+   "ambiente": "rua"
+  },
+  {
+   "cena": "varanda",
+   "dur": 8,
+   "modo": "noite",
+   "cam": {
+    "z": [
+     1.0,
+     1.25
+    ],
+    "c": [
+     540,
+     1300
+    ]
+   },
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "Esse 'de novo' dói mais que a dívida. Mas você não falhou. Você só fechou um acordo sem saber quanto cabia."
+    }
+   ],
+   "sfx": [
+    [
+     1.5,
+     "carro"
+    ]
+   ],
+   "ambiente": "rua"
+  },
+  {
+   "cena": "mesa-planilha",
+   "dur": 9,
+   "modo": "quente",
+   "cam": {
+    "z": [
+     1.0,
+     1.0
+    ],
+    "c": [
+     540,
+     960
+    ]
+   },
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "Dessa vez, antes de qualquer ligação, vocês sentam na mesa da cozinha com a planilha. Quanto entra. O que não dá pra cortar. Quanto sobra."
+    }
+   ],
+   "sfx": [],
+   "trilha": true
+  },
+  {
+   "cena": "numero",
+   "dur": 5,
+   "modo": "quente",
+   "cam": {
+    "z": [
+     1.0,
+     1.2
+    ],
+    "c": [
+     540,
+     760
+    ]
+   },
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "Sobra cento e cinquenta. Não duzentos e oitenta. Aquela conta nunca ia fechar."
+    }
+   ],
+   "sfx": [
+    [
+     0.5,
+     "batida"
+    ],
+    [
+     1.6,
+     "batida"
+    ]
+   ],
+   "trilha": true
+  },
+  {
+   "cena": "contraproposta",
+   "dur": 8,
+   "modo": "quente",
+   "cam": {
+    "z": [
+     1.0,
+     1.12
+    ],
+    "c": [
+     700,
+     1100
+    ]
+   },
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "Você manda a contraproposta por escrito, com a parcela que cabe. Pode ser que aceitem, pode ser que não. Mas agora você negocia com o número na mão."
+    }
+   ],
+   "sfx": [
+    [
+     3.3,
+     "pop"
+    ],
+    [
+     3.6,
+     "notif"
+    ]
+   ],
+   "trilha": true
+  },
+  {
+   "cena": "ombro",
+   "dur": 3,
+   "modo": "quente",
+   "cam": {
+    "z": [
+     1.1,
+     1.0
+    ],
+    "c": [
+     540,
+     900
+    ]
+   },
+   "falas": [
+    {
+     "voz": "esposa",
+     "texto": "Agora a gente sabe o tamanho disso."
+    }
+   ],
+   "sfx": [],
+   "trilha": true
+  },
+  {
+   "cena": "kit2",
+   "dur": 5,
+   "modo": "manha",
+   "cam": {
+    "z": [
+     1.0,
+     1.0
+    ],
+    "c": [
+     540,
+     960
+    ]
+   },
+   "kit_titulo": "KIT NEGOCIE SEM GOLPE · PLANILHA + PDF",
+   "kit_itens": [
+    "Planilha simuladora",
+    "Mensagem de contraproposta"
+   ],
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "A planilha que mostra quanto cabe e a mensagem de contraproposta tão no Kit Negocie Sem Golpe. Link no perfil."
+    }
+   ],
+   "sfx": [
+    [
+     0.1,
+     "pop"
+    ]
+   ],
+   "trilha": true
+  },
+  {
+   "cena": "pergunta",
+   "dur": 5,
+   "modo": "noite",
+   "cam": {
+    "z": [
+     1.0,
+     1.0
+    ],
+    "c": [
+     540,
+     960
+    ]
+   },
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "Antes de fechar qualquer acordo, responde: quanto cabe no seu mês? Comenta CABE se você vai fazer essa conta hoje."
+    }
+   ],
+   "sfx": [],
+   "trilha": true
+  }
+ ]
+}

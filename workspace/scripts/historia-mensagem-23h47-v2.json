@@ -1,0 +1,455 @@
+{
+ "id": "historia-mensagem-23h47-v2",
+ "rodape": "História fictícia · material educativo",
+ "contador_divida": "DÍVIDA: R$ 1.700",
+ "contador_golpe": {
+  "texto": "GOLPE EVITADO: R$ 89",
+  "cena": 7
+ },
+ "palavras_perigo": [
+  "negativado",
+  "golpe",
+  "meia-noite"
+ ],
+ "cenas": [
+  {
+   "cena": "quarto",
+   "dur": 3,
+   "modo": "noite",
+   "cam": {
+    "z": [
+     1.0,
+     1.18
+    ],
+    "c": [
+     300,
+     900
+    ]
+   },
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "Você tá deitado. Mas não tá dormindo."
+    }
+   ],
+   "sfx": [],
+   "ambiente": true
+  },
+  {
+   "cena": "olhos",
+   "dur": 5,
+   "modo": "noite",
+   "cam": {
+    "z": [
+     1.0,
+     1.08
+    ],
+    "c": [
+     540,
+     760
+    ]
+   },
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "Você tá fazendo conta. O salário caiu dia cinco. Hoje é dia dezoito… e já acabou."
+    }
+   ],
+   "sfx": [
+    [
+     0.3,
+     "grave"
+    ],
+    [
+     1.3,
+     "tique"
+    ],
+    [
+     2.3,
+     "tique"
+    ],
+    [
+     3.3,
+     "tique"
+    ]
+   ],
+   "ambiente": true
+  },
+  {
+   "cena": "vibra",
+   "dur": 4,
+   "modo": "noite",
+   "cam": {
+    "z": [
+     1.0,
+     1.0
+    ],
+    "c": [
+     540,
+     960
+    ],
+    "tremor": [
+     0.0,
+     1.3
+    ]
+   },
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "Aí o celular vibra no travesseiro."
+    },
+    {
+     "voz": "notificacao",
+     "texto": "Último aviso. Seu nome será negativado hoje.",
+     "pausa_antes": 0.15
+    }
+   ],
+   "sfx": [
+    [
+     0.05,
+     "vibra"
+    ],
+    [
+     1.25,
+     "notif"
+    ]
+   ],
+   "ambiente": true
+  },
+  {
+   "cena": "cartao",
+   "dur": 5,
+   "modo": "noite",
+   "cam": {
+    "z": [
+     1.0,
+     1.1
+    ],
+    "c": [
+     540,
+     900
+    ]
+   },
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "O cartão da loja. Era pro material das crianças. Aí cortaram suas horas… e a fatura virou bola de neve."
+    }
+   ],
+   "sfx": [
+    [
+     2.7,
+     "coracao"
+    ],
+    [
+     3.5,
+     "coracao"
+    ],
+    [
+     4.3,
+     "coracao"
+    ]
+   ],
+   "ambiente": true,
+   "piscar_divida": true
+  },
+  {
+   "cena": "chamadas",
+   "dur": 2,
+   "modo": "noite",
+   "cam": {
+    "z": [
+     1.0,
+     1.0
+    ],
+    "c": [
+     540,
+     960
+    ]
+   },
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "Você não atende mais número desconhecido."
+    }
+   ],
+   "sfx": [
+    [
+     0.1,
+     "toque"
+    ],
+    [
+     0.45,
+     "toque"
+    ],
+    [
+     0.8,
+     "toque"
+    ],
+    [
+     1.15,
+     "toque"
+    ],
+    [
+     1.5,
+     "toque"
+    ],
+    [
+     1.85,
+     "toque"
+    ]
+   ],
+   "ambiente": true
+  },
+  {
+   "cena": "nova-mensagem",
+   "dur": 6,
+   "modo": "noite",
+   "cam": {
+    "z": [
+     1.0,
+     1.25
+    ],
+    "c": [
+     540,
+     820
+    ]
+   },
+   "falas": [
+    {
+     "voz": "notificacao",
+     "texto": "Pague oitenta e nove e libere noventa por cento de desconto. Só até meia-noite."
+    },
+    {
+     "voz": "pensamento",
+     "texto": "Cento e setenta e acaba esse pesadelo… Eu pago.",
+     "pausa_antes": 0.2
+    }
+   ],
+   "sfx": [
+    [
+     0.05,
+     "notif"
+    ],
+    [
+     1.0,
+     "tique"
+    ],
+    [
+     1.8,
+     "tique"
+    ],
+    [
+     2.6,
+     "tique"
+    ],
+    [
+     3.4,
+     "tique"
+    ],
+    [
+     4.1,
+     "tique"
+    ],
+    [
+     4.7,
+     "tique"
+    ],
+    [
+     1.2,
+     "coracao"
+    ],
+    [
+     2.0,
+     "coracao"
+    ],
+    [
+     2.7,
+     "coracao"
+    ],
+    [
+     3.3,
+     "coracao"
+    ],
+    [
+     3.8,
+     "coracao"
+    ],
+    [
+     4.3,
+     "coracao"
+    ],
+    [
+     4.8,
+     "coracao"
+    ]
+   ],
+   "ambiente": true
+  },
+  {
+   "cena": "pix-mae",
+   "dur": 5,
+   "modo": "noite",
+   "cam": {
+    "z": [
+     1.0,
+     1.0
+    ],
+    "c": [
+     540,
+     960
+    ]
+   },
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "Você abre o Pix. O dedo no botão."
+    },
+    {
+     "voz": "mae",
+     "texto": "Calma, meu filho. Quem tem pressa paga duas vezes.",
+     "pausa_antes": 1.0
+    }
+   ],
+   "sfx": [],
+   "ambiente": true,
+   "silencio_antes_da_fala": 1,
+   "piano_na_fala": 1
+  },
+  {
+   "cena": "golpe",
+   "dur": 6,
+   "modo": "noite",
+   "cam": {
+    "z": [
+     1.0,
+     1.15
+    ],
+    "c": [
+     540,
+     700
+    ]
+   },
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "Você olha de novo. O Pix é pra um tal de Jeferson. Desde quando a loja se chama Jeferson? Era golpe."
+    }
+   ],
+   "sfx": [],
+   "ambiente": true,
+   "itens_frac": [
+    0.46,
+    0.6,
+    0.72
+   ],
+   "stamp_frac": 0.86
+  },
+  {
+   "cena": "manha",
+   "dur": 8,
+   "modo": "manha",
+   "cam": {
+    "z": [
+     1.0,
+     1.06
+    ],
+    "c": [
+     540,
+     900
+    ]
+   },
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "No outro dia, você coloca tudo numa planilha. Quanto entra, quanto sai, quanto sobra. Pela primeira vez em meses, você sabe quanto cabe no seu mês."
+    }
+   ],
+   "sfx": [],
+   "ambiente": false,
+   "trilha": true
+  },
+  {
+   "cena": "app",
+   "dur": 6,
+   "modo": "manha",
+   "cam": {
+    "z": [
+     1.0,
+     1.1
+    ],
+    "c": [
+     700,
+     1000
+    ]
+   },
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "Pelo app oficial, você pede as opções por escrito. A dívida não sumiu. Mas agora você só aceita o que cabe."
+    }
+   ],
+   "sfx": [],
+   "ambiente": false,
+   "trilha": true
+  },
+  {
+   "cena": "kit",
+   "dur": 5,
+   "modo": "manha",
+   "cam": {
+    "z": [
+     1.0,
+     1.0
+    ],
+    "c": [
+     540,
+     900
+    ]
+   },
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "A planilha, as mensagens e o checklist dessa história estão no Kit Negocie Sem Golpe. Link no perfil."
+    }
+   ],
+   "sfx": [
+    [
+     0.35,
+     "pop"
+    ]
+   ],
+   "ambiente": false,
+   "trilha": true
+  },
+  {
+   "cena": "loop",
+   "dur": 3,
+   "modo": "noite",
+   "cam": {
+    "z": [
+     1.0,
+     1.2
+    ],
+    "c": [
+     300,
+     900
+    ]
+   },
+   "falas": [
+    {
+     "voz": "narrador",
+     "texto": "E você? Também perde o sono com conta atrasada? Conta aqui."
+    }
+   ],
+   "sfx": [],
+   "ambiente": true
+  }
+ ],
+ "vozes": {
+  "narrador": "YU8EsJtXFMyKMxYtheDk",
+  "pensamento": "YU8EsJtXFMyKMxYtheDk",
+  "notificacao": "PENDENTE",
+  "mae": "PENDENTE"
+ }
+}

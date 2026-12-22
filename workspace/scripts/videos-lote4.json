@@ -1,0 +1,107 @@
+[
+  {"id": "l4-01-manha-folha-dividas", "cards": [
+    {"dur": 4, "title": "Sabe quanto deve, somando tudo?", "size": 80},
+    {"dur": 10, "title": "Evitar a fatura é normal", "sub": "Você não está sozinho"},
+    {"dur": 12, "title": "Uma folha, uma linha por dívida", "sub": "Credor · valor cobrado hoje · dias de atraso · contato oficial confirmado"},
+    {"dur": 10, "title": "A aba Simulador já tem a linha", "sub": "Planilha pronta para preencher"},
+    {"dur": 6, "title": "Kit: link no perfil", "sub": "Produto próprio · material educativo", "size": 80}
+  ]},
+  {"id": "l4-01-tarde-aba-orcamento", "cards": [
+    {"dur": 4, "title": "Quanto sobra para dívida?", "size": 80},
+    {"dur": 10, "title": "Entradas R$ 2.000 · essenciais R$ 1.450", "sub": "Exemplo fictício"},
+    {"dur": 12, "title": "Margem R$ 100 · disponível R$ 450", "sub": "Esse é o teto da soma das parcelas"},
+    {"dur": 10, "title": "Zero ou negativo? Não é falha sua", "sub": "Revise gastos e negocie por escrito"},
+    {"dur": 6, "title": "Planilha do kit: link no perfil", "sub": "Produto próprio · material educativo", "size": 80}
+  ]},
+  {"id": "l4-01-noite-uma-folha-quanto-deve", "cards": [
+    {"dur": 4, "title": "Proposta sem conta na mão: você aceitaria?", "size": 80},
+    {"dur": 10, "title": "Sem o número na mão, a pressa decide", "sub": "Proposta sem conta pode não caber"},
+    {"dur": 12, "title": "Guia PDF · 10 modelos de mensagem", "sub": "Checklist antigolpe · planilha simuladora"},
+    {"dur": 10, "title": "R$ 24,90 · pagamento único", "sub": "Garantia legal de 7 dias"},
+    {"dur": 6, "title": "Link no perfil", "sub": "Produto próprio · material educativo · resultado depende do credor", "size": 80}
+  ]},
+  {"id": "l4-02-manha-ligacao-cobranca", "cards": [
+    {"dur": 4, "title": "Ligação dizendo que você deve?", "size": 80},
+    {"dur": 10, "title": "Sem saber se é credor ou golpe?", "sub": "A pressa aparece nessa hora"},
+    {"dur": 12, "title": "Não passe senha, SMS nem código do cartão", "sub": "Por telefone, esses dados você não informa"},
+    {"dur": 10, "title": "Não ligue de volta", "sub": "Use o canal oficial do credor"},
+    {"dur": 6, "title": "Checklist de 12 sinais: link no perfil", "sub": "Produto próprio · material educativo", "size": 80}
+  ]},
+  {"id": "l4-02-tarde-negociar-sem-dinheiro", "cards": [
+    {"dur": 4, "title": "Sem dinheiro à vista? Dá para negociar", "size": 80},
+    {"dur": 10, "title": "Dá para pedir proposta e analisar", "sub": "Só feche o que cabe no mês"},
+    {"dur": 12, "title": "Peça por escrito, no canal oficial", "sub": "Pergunte o valor de cada parcela e o total"},
+    {"dur": 10, "title": "Parcela não cabe? Contraproponha", "sub": "Anote o protocolo"},
+    {"dur": 6, "title": "10 modelos prontos: link no perfil", "sub": "Produto próprio · material educativo", "size": 80}
+  ]},
+  {"id": "l4-02-noite-kit-nao-resolve-sozinho", "cards": [
+    {"dur": 4, "title": "Esse kit resolve minha dívida?", "size": 80},
+    {"dur": 10, "title": "Não. Não promete desconto nem aprovação", "sub": "Quem decide a proposta é o credor"},
+    {"dur": 12, "title": "Guia · 10 modelos · checklist · planilha", "sub": "Organização para negociar por escrito"},
+    {"dur": 10, "title": "R$ 24,90 · pagamento único", "sub": "Garantia legal de 7 dias"},
+    {"dur": 6, "title": "Link no perfil", "sub": "Produto próprio · material educativo · resultado depende do credor", "size": 80}
+  ]},
+  {"id": "l4-03-manha-acordo-nao-cabe", "cards": [
+    {"dur": 4, "title": "Aceitou acordo e a parcela não cabe?", "size": 80},
+    {"dur": 10, "title": "Acordo que não cabe vira nova dívida", "sub": "O problema só muda de nome"},
+    {"dur": 12, "title": "Some todas as parcelas que você já tem", "sub": "Compare com o que sobra de verdade"},
+    {"dur": 10, "title": "Planilha simuladora mostra se cabe", "sub": "Aba Resumo com a folga"},
+    {"dur": 6, "title": "Link no perfil · produto próprio", "sub": "Produto próprio · material educativo", "size": 80}
+  ]},
+  {"id": "l4-03-tarde-sinais-golpe-12", "cards": [
+    {"dur": 4, "title": "Quantos sinais de golpe até parar?", "sub": "Um já basta", "size": 80},
+    {"dur": 10, "title": "Pressa · taxa antecipada · Pix pessoal", "sub": "Golpe de cobrança costuma vir assim"},
+    {"dur": 12, "title": "1 Beneficiário diferente · 2 Taxa para liberar · 3 Pressa hoje", "sub": "Sinais do checklist do kit"},
+    {"dur": 10, "title": "Confirme no site ou app oficial", "sub": "Peça o protocolo por escrito"},
+    {"dur": 6, "title": "Checklist com 12 sinais: link no perfil", "sub": "Produto próprio · material educativo", "size": 80}
+  ]},
+  {"id": "l4-03-noite-pressa-golpista", "cards": [
+    {"dur": 4, "title": "Quem paga com pressa pode pagar errado", "size": 80},
+    {"dur": 10, "title": "Golpista sabe disso", "sub": "A pressa faz aceitar o que não conferiu"},
+    {"dur": 12, "title": "Modelo pronto: peça 2 dias úteis", "sub": "Por escrito, no canal oficial"},
+    {"dur": 10, "title": "R$ 24,90 · pagamento único", "sub": "7 dias de arrependimento"},
+    {"dur": 6, "title": "Link no perfil", "sub": "Produto próprio · material educativo · resultado depende do credor", "size": 80}
+  ]},
+  {"id": "l4-04-manha-dinheiro-some-mes", "cards": [
+    {"dur": 4, "title": "O dinheiro some antes do fim do mês?", "size": 80},
+    {"dur": 10, "title": "A dívida come o essencial?", "sub": "Paga-se a conta que grita mais"},
+    {"dur": 12, "title": "Primeiro o essencial, depois a margem", "sub": "Moradia, comida, água, luz, gás, transporte, remédio"},
+    {"dur": 10, "title": "O guia ensina o cálculo", "sub": "Em quatro linhas, com a planilha"},
+    {"dur": 6, "title": "Kit: link no perfil", "sub": "Produto próprio · material educativo", "size": 80}
+  ]},
+  {"id": "l4-04-tarde-planilha-contas-em-dia", "cards": [
+    {"dur": 4, "title": "Planilha de um mês, por dentro", "size": 80},
+    {"dur": 10, "title": "Bônus: planilha Contas em dia", "sub": "Um mês, arquivo .xlsx"},
+    {"dur": 12, "title": "Entradas · contas · pago ou pendente", "sub": "Mostra quanto sobra no mês"},
+    {"dur": 10, "title": "O que sobra vai para a aba Orçamento", "sub": "Conta de parcela com número real"},
+    {"dur": 6, "title": "Abre grátis no Google Planilhas · link no perfil", "sub": "Produto próprio · material educativo", "size": 80}
+  ]},
+  {"id": "l4-04-noite-pagamento-unico", "cards": [
+    {"dur": 4, "title": "Não é assinatura. É pagamento único.", "size": 80},
+    {"dur": 10, "title": "R$ 24,90, pago uma vez", "sub": "Sem mensalidade para usar o material"},
+    {"dur": 12, "title": "Guia PDF · 10 modelos · checklist", "sub": "Planilha simuladora e bônus Contas em dia"},
+    {"dur": 10, "title": "Compare com a parcela que vai aceitar", "sub": "Garantia legal de 7 dias"},
+    {"dur": 6, "title": "Link no perfil", "sub": "Produto próprio · material educativo · resultado depende do credor", "size": 80}
+  ]},
+  {"id": "l4-05-manha-carta-do-banco", "cards": [
+    {"dur": 4, "title": "Carta do banco na gaveta?", "size": 80},
+    {"dur": 10, "title": "A data de vencimento não espera", "sub": "Guardar sem ler não resolve"},
+    {"dur": 12, "title": "Anote: credor, valor e vencimento", "sub": "Só isso já tira um peso da gaveta"},
+    {"dur": 10, "title": "Peça por escrito, no canal oficial", "sub": "Lista completa no guia do kit"},
+    {"dur": 6, "title": "Kit: link no perfil", "sub": "Produto próprio · material educativo", "size": 80}
+  ]},
+  {"id": "l4-05-tarde-nao-sei-planilha", "cards": [
+    {"dur": 4, "title": "Não sei mexer em planilha?", "size": 80},
+    {"dur": 10, "title": "Não precisa de conhecimento avançado", "sub": "Entendo que planilha assusta"},
+    {"dur": 12, "title": "O guia explica cada campo", "sub": "Exemplos fictícios: apague e coloque os seus"},
+    {"dur": 10, "title": "Comece por 3 números", "sub": "Entradas, essenciais e margem"},
+    {"dur": 6, "title": "Kit: link no perfil", "sub": "Produto próprio · material educativo", "size": 80}
+  ]},
+  {"id": "l4-05-noite-o-que-voce-leva", "cards": [
+    {"dur": 4, "title": "3 arquivos para negociar sem cair em golpe", "size": 80},
+    {"dur": 10, "title": "Guia PDF · planilha simuladora · bônus", "sub": "Três partes"},
+    {"dur": 12, "title": "10 modelos · checklist de 12 sinais", "sub": "Planilha: a parcela cabe no mês?"},
+    {"dur": 10, "title": "R$ 24,90 · pagamento único", "sub": "Garantia legal de 7 dias"},
+    {"dur": 6, "title": "Link no perfil", "sub": "Produto próprio · material educativo · resultado depende do credor", "size": 80}
+  ]}
+]

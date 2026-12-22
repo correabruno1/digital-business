@@ -1,0 +1,428 @@
+{
+ "id": "historia-ligacao-no-caixa",
+ "rodape": "História fictícia · material educativo",
+ "contador_divida": "LIGAÇÕES HOJE: 5",
+ "contador_golpe": {
+  "texto": "GOLPE EVITADO: R$ 340",
+  "cena": 6
+ },
+ "palavras_perigo": [
+  "processo",
+  "oficial",
+  "agora",
+  "golpe"
+ ],
+ "vozes": {
+  "narradora": "a definir (feminina)",
+  "golpista": "a definir (masculina, educada)",
+  "pensamento": "mesma da narradora",
+  "colega": "a definir (feminina, direta)"
+ },
+ "cenas": [
+  {
+   "cena": "caixa",
+   "dur": 3,
+   "modo": "frio",
+   "cam": {
+    "z": [
+     1.0,
+     1.0
+    ],
+    "c": [
+     540,
+     960
+    ],
+    "tremor": [
+     0,
+     1.0
+    ]
+   },
+   "falas": [
+    {
+     "voz": "narradora",
+     "texto": "Você tá no caixa, com fila. E o celular toca pela quinta vez."
+    }
+   ],
+   "topo": [
+    [
+     0,
+     "LIGAÇÕES HOJE: 4"
+    ],
+    [
+     1.1,
+     "LIGAÇÕES HOJE: 5"
+    ]
+   ],
+   "sfx": [
+    [
+     0,
+     "vibra"
+    ],
+    [
+     1.1,
+     "bipe"
+    ],
+    [
+     1.9,
+     "bipe"
+    ],
+    [
+     2.7,
+     "bipe"
+    ],
+    [
+     3.5,
+     "bipe"
+    ]
+   ],
+   "ambiente": "mercado"
+  },
+  {
+   "cena": "costas",
+   "dur": 4,
+   "modo": "frio",
+   "cam": {
+    "z": [
+     1.0,
+     1.1
+    ],
+    "c": [
+     650,
+     800
+    ]
+   },
+   "falas": [
+    {
+     "voz": "narradora",
+     "texto": "Você sabe quem é. Você vira de costas, abaixa a voz e atende."
+    }
+   ],
+   "sfx": [],
+   "ambiente": "abafado"
+  },
+  {
+   "cena": "ligacao",
+   "dur": 7,
+   "modo": "frio",
+   "cam": {
+    "z": [
+     1.0,
+     1.3
+    ],
+    "c": [
+     430,
+     950
+    ]
+   },
+   "txt_frac": [
+    0.25,
+    0.55
+   ],
+   "falas": [
+    {
+     "voz": "golpista",
+     "texto": "Aqui é do jurídico. Tem um processo no seu CPF. Se não regularizar hoje, o oficial vai até a sua casa."
+    }
+   ],
+   "sfx": [
+    [
+     3.0,
+     "grave"
+    ]
+   ],
+   "ambiente": "abafado"
+  },
+  {
+   "cena": "imaginada",
+   "dur": 4,
+   "modo": "manha",
+   "cam": {
+    "z": [
+     1.0,
+     1.0
+    ],
+    "c": [
+     540,
+     960
+    ],
+    "tremor": [
+     0.4,
+     3.0
+    ]
+   },
+   "falas": [
+    {
+     "voz": "narradora",
+     "texto": "Sua mão gela. Você pensa nos seus filhos abrindo a porta."
+    }
+   ],
+   "sfx": [
+    [
+     0.3,
+     "coracao"
+    ],
+    [
+     1.1,
+     "coracao"
+    ],
+    [
+     1.9,
+     "coracao"
+    ],
+    [
+     2.7,
+     "coracao"
+    ]
+   ]
+  },
+  {
+   "cena": "pix340",
+   "dur": 7,
+   "modo": "frio",
+   "cam": {
+    "z": [
+     1.0,
+     1.15
+    ],
+    "c": [
+     540,
+     700
+    ]
+   },
+   "falas": [
+    {
+     "voz": "golpista",
+     "texto": "Pra suspender, é só pagar as custas. Trezentos e quarenta no Pix. Agora."
+    },
+    {
+     "voz": "pensamento",
+     "texto": "Se eu pagar, isso para. Pelo menos isso para."
+    }
+   ],
+   "sfx": [
+    [
+     0.2,
+     "coracao"
+    ],
+    [
+     1.0,
+     "coracao"
+    ],
+    [
+     1.8,
+     "coracao"
+    ],
+    [
+     2.5,
+     "coracao"
+    ],
+    [
+     3.2,
+     "coracao"
+    ],
+    [
+     3.9,
+     "coracao"
+    ],
+    [
+     4.5,
+     "coracao"
+    ],
+    [
+     5.1,
+     "coracao"
+    ],
+    [
+     5.7,
+     "coracao"
+    ]
+   ],
+   "ambiente": "abafado"
+  },
+  {
+   "cena": "colega",
+   "dur": 6,
+   "modo": "frio",
+   "cam": {
+    "z": [
+     1.0,
+     1.06
+    ],
+    "c": [
+     540,
+     880
+    ]
+   },
+   "falas": [
+    {
+     "voz": "narradora",
+     "texto": "A colega do caixa do lado vê a sua cara."
+    },
+    {
+     "voz": "colega",
+     "texto": "Desliga isso. Ninguém sério cobra assim.",
+     "pausa_antes": 1.0
+    }
+   ],
+   "silencio_antes_da_fala": 1,
+   "sfx": [],
+   "ambiente": "mercado"
+  },
+  {
+   "cena": "copa",
+   "dur": 10,
+   "modo": "manha",
+   "cam": {
+    "z": [
+     1.0,
+     1.08
+    ],
+    "c": [
+     600,
+     800
+    ]
+   },
+   "itens_frac": [
+    0.3,
+    0.42,
+    0.54
+   ],
+   "stamp_frac": 0.66,
+   "preso_frac": 0.8,
+   "falas": [
+    {
+     "voz": "narradora",
+     "texto": "Na pausa do almoço, você lê o checklist. Ameaça, taxa pra suspender, Pix pra pessoa física. Era golpe. E ninguém vai preso por dívida de cartão."
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "cena": "noite-cozinha",
+   "dur": 7,
+   "modo": "quente",
+   "cam": {
+    "z": [
+     1.0,
+     1.08
+    ],
+    "c": [
+     540,
+     960
+    ]
+   },
+   "falas": [
+    {
+     "voz": "narradora",
+     "texto": "À noite, você coloca as dívidas na planilha. Pela primeira vez, elas têm nome, valor e ordem."
+    }
+   ],
+   "sfx": [],
+   "ambiente": "rua",
+   "trilha": true
+  },
+  {
+   "cena": "atende",
+   "dur": 7,
+   "modo": "frio",
+   "cam": {
+    "z": [
+     1.0,
+     1.0
+    ],
+    "c": [
+     540,
+     960
+    ]
+   },
+   "txt_frac": 0.55,
+   "falas": [
+    {
+     "voz": "narradora",
+     "texto": "E se ligarem de novo, você já tem a frase pronta: esses dados eu não passo por telefone."
+    }
+   ],
+   "sfx": [
+    [
+     0.2,
+     "toque"
+    ],
+    [
+     0.7,
+     "toque"
+    ],
+    [
+     1.2,
+     "toque"
+    ],
+    [
+     1.7,
+     "pop"
+    ]
+   ],
+   "ambiente": "mercado",
+   "trilha": true
+  },
+  {
+   "cena": "kit2",
+   "dur": 4,
+   "modo": "manha",
+   "cam": {
+    "z": [
+     1.0,
+     1.0
+    ],
+    "c": [
+     540,
+     960
+    ]
+   },
+   "falas": [
+    {
+     "voz": "narradora",
+     "texto": "O roteiro de ligação, o checklist e a planilha tão no Kit Negocie Sem Golpe."
+    }
+   ],
+   "sfx": [
+    [
+     0.1,
+     "pop"
+    ]
+   ],
+   "trilha": true
+  },
+  {
+   "cena": "final-salva",
+   "dur": 4,
+   "modo": "frio",
+   "cam": {
+    "z": [
+     1.0,
+     1.0
+    ],
+    "c": [
+     540,
+     960
+    ]
+   },
+   "falas": [
+    {
+     "voz": "narradora",
+     "texto": "Salva esse vídeo e manda pra quem tá atendendo essas ligações. O kit tá no link do perfil."
+    }
+   ],
+   "sfx": [
+    [
+     1.0,
+     "bipe"
+    ],
+    [
+     2.4,
+     "bipe"
+    ]
+   ],
+   "ambiente": "mercado",
+   "trilha": true
+  }
+ ]
+}

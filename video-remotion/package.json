@@ -1,0 +1,15 @@
+{
+  "name": "video-remotion",
+  "private": true,
+  "version": "0.0.1",
+  "description": "Camada de acabamento (legendas animadas, transições) para os vídeos da Vitrin3. Teste isolado.",
+  "dependencies": {
+    "@remotion/captions": "^4.0.551",
+    "@remotion/cli": "^4.0.551",
+    "@types/react": "^19.3.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.551",
+    "typescript": "^7.1.2"
+  }
+}

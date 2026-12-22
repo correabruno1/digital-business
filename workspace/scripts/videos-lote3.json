@@ -1,0 +1,194 @@
+[
+ {
+  "id": "l3-01-dor-falar-credor",
+  "cards": [
+   {
+    "dur": 4,
+    "title": "Trava na hora de falar com o credor?",
+    "size": 80
+   },
+   {
+    "dur": 10,
+    "title": "Anote antes o que você quer pedir",
+    "sub": "Pode me enviar a proposta por escrito?"
+   },
+   {
+    "dur": 12,
+    "title": "Por escrito, você tem tempo e registro",
+    "sub": "Só por telefone? Peça pelo canal oficial"
+   },
+   {
+    "dur": 10,
+    "title": "Não decida na pressa",
+    "sub": "Vou analisar e retorno por escrito"
+   },
+   {
+    "dur": 6,
+    "title": "Modelos prontos: link no perfil",
+    "sub": "Produto próprio · material educativo",
+    "size": 80
+   }
+  ]
+ },
+ {
+  "id": "l3-02-golpe-boleto-acordo",
+  "cards": [
+   {
+    "dur": 4,
+    "title": "Recebeu boleto de acordo?",
+    "sub": "Pare e confira antes de pagar",
+    "size": 80
+   },
+   {
+    "dur": 10,
+    "badge": "1",
+    "title": "Beneficiário que você não reconhece?",
+    "sub": "Desconfie e confirme antes"
+   },
+   {
+    "dur": 12,
+    "badge": "2",
+    "title": "Taxa para 'liberar' o acordo?",
+    "sub": "Pare e confirme no canal oficial"
+   },
+   {
+    "dur": 10,
+    "badge": "3",
+    "title": "Pressa para pagar hoje?",
+    "sub": "Peça por escrito antes de pagar"
+   },
+   {
+    "dur": 6,
+    "title": "Checklist completo: link no perfil",
+    "sub": "Produto próprio · material educativo",
+    "size": 80
+   }
+  ]
+ },
+ {
+  "id": "l3-03-quanto-cabe",
+  "cards": [
+   {
+    "dur": 4,
+    "title": "Não aceite proposta sem esta conta",
+    "size": 80
+   },
+   {
+    "dur": 12,
+    "title": "Exemplo fictício: entradas 3.000",
+    "sub": "Essenciais 2.200 · Margem 300 · Sobra 500"
+   },
+   {
+    "dur": 12,
+    "title": "Todas as parcelas somadas passam de 500?",
+    "sub": "Então não cabe (exemplo fictício)"
+   },
+   {
+    "dur": 10,
+    "title": "Zero também é um número",
+    "sub": "O essencial vem antes da dívida"
+   },
+   {
+    "dur": 4,
+    "title": "Simulador: link no perfil",
+    "sub": "Produto próprio · material educativo",
+    "size": 80
+   }
+  ]
+ },
+ {
+  "id": "l3-04-o-que-tem-no-kit",
+  "cards": [
+   {
+    "dur": 4,
+    "title": "O que tem dentro deste kit?",
+    "size": 80
+   },
+   {
+    "dur": 10,
+    "title": "Guia em PDF",
+    "sub": "Lista das dívidas, orçamento e prioridade"
+   },
+   {
+    "dur": 12,
+    "badge": "10",
+    "title": "Modelos de mensagem prontos",
+    "sub": "WhatsApp, e-mail e roteiro de ligação"
+   },
+   {
+    "dur": 10,
+    "title": "Checklist antigolpe + simulador",
+    "sub": "Planilhas .xlsx + bônus Contas em Dia"
+   },
+   {
+    "dur": 6,
+    "title": "R$ 24,90 · link no perfil",
+    "sub": "Produto próprio · material educativo",
+    "size": 80
+   }
+  ]
+ },
+ {
+  "id": "l3-05-por-que-pagar",
+  "cards": [
+   {
+    "dur": 4,
+    "title": "Tem modelo de carta grátis?",
+    "sub": "Tem sim",
+    "size": 80
+   },
+   {
+    "dur": 10,
+    "title": "Existem modelos gratuitos",
+    "sub": "Não são segredo"
+   },
+   {
+    "dur": 12,
+    "title": "Na minha visão: falta tudo junto",
+    "sub": "Lista, orçamento, parcela, mensagens, antigolpe"
+   },
+   {
+    "dur": 10,
+    "title": "Já tem tudo organizado?",
+    "sub": "Talvez não precise"
+   },
+   {
+    "dur": 6,
+    "title": "Produto próprio · link no perfil",
+    "sub": "Produto próprio · material educativo",
+    "size": 80
+   }
+  ]
+ },
+ {
+  "id": "l3-06-pos-acordo-planilha",
+  "cards": [
+   {
+    "dur": 4,
+    "title": "Fechou o acordo? Ainda não acabou",
+    "size": 80
+   },
+   {
+    "dur": 10,
+    "title": "Guarde cada comprovante",
+    "sub": "E peça o de quitação por escrito"
+   },
+   {
+    "dur": 12,
+    "title": "Confira se a cobrança parou",
+    "sub": "Não aparece? Cobre pelo canal oficial"
+   },
+   {
+    "dur": 10,
+    "title": "Bônus: planilha 'Contas em dia'",
+    "sub": "Veja quanto sobra no mês"
+   },
+   {
+    "dur": 6,
+    "title": "Kit: link no perfil",
+    "sub": "Produto próprio · material educativo",
+    "size": 80
+   }
+  ]
+ }
+]

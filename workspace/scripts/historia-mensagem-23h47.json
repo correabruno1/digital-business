@@ -1,0 +1,26 @@
+{
+  "id": "historia-mensagem-23h47",
+  "rodape": "História fictícia · material educativo",
+  "contador_divida": "DÍVIDA: R$ 1.700",
+  "contador_golpe": {"texto": "GOLPE EVITADO: R$ 89", "a_partir_da_cena": 6},
+  "cenas": [
+    {"dur": 3, "cena": "celular-mensagem", "fala": "Vinte e três e quarenta e sete. Seu celular vibra.",
+     "sfx": [[0.05, "vibra"], [0.9, "notif"]]},
+    {"dur": 6, "cena": "deitado", "fala": "Você deve mil e setecentos no cartão da loja. Faz oito meses. E todo dia você finge que essa conta não existe.",
+     "piscar_divida": true, "sfx": [[0.0, "grave"]]},
+    {"dur": 6, "cena": "susto-relogio", "fala": "Noventa por cento de desconto. Em vez de mil e setecentos, cento e setenta. Seu coração dispara.",
+     "sfx": [[0.2, "notif"], [0.6, "coracao"], [1.4, "coracao"], [2.2, "coracao"], [3.0, "coracao"], [3.8, "coracao"], [4.6, "coracao"], [5.4, "coracao"]]},
+    {"dur": 6, "cena": "pix-flashback", "fala": "Você abre o Pix. Digita oitenta e nove. O dedo já tá no botão… e aí você lembra da sua mãe.",
+     "flashback_a_partir_de": 0.62, "sfx": []},
+    {"dur": 9, "cena": "tres-alertas", "fala": "Você olha de novo. A chave Pix é um CPF. O nome é Jeferson. Não é a loja. Taxa pra liberar acordo. Prazo até meia-noite. Três sinais de golpe numa mensagem só.",
+     "itens_t": [3.6, 5.6, 7.2], "sfx": [[3.6, "erro"], [5.6, "erro"], [7.2, "erro"]]},
+    {"dur": 9, "cena": "app-dia", "fala": "No dia seguinte, você abre o aplicativo da loja, o que você mesmo baixou. A dívida tá lá. E ninguém cobra taxa pra negociar. Você escreve: Podem me enviar as opções de pagamento por escrito?",
+     "sfx": []},
+    {"dur": 7, "cena": "proposta", "fala": "A proposta chega por escrito, com protocolo. Agora você sabe com quem tá falando, e só fecha o que cabe no seu mês.",
+     "sfx": [[3.2, "plim"]]},
+    {"dur": 7, "cena": "mae-kit", "fala": "Sua mãe tinha razão. Quem tem pressa paga duas vezes. Quem confere paga uma. A mensagem que você mandou e o checklist que te salvou estão no Kit Negocie Sem Golpe. Link no perfil.",
+     "sfx": []},
+    {"dur": 3, "cena": "pergunta", "fala": "E você, já recebeu uma mensagem assim? Conta aqui.",
+     "sfx": []}
+  ]
+}

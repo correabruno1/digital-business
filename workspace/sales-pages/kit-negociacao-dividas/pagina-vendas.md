@@ -4,7 +4,7 @@
 
 Organize suas dívidas, descubra quanto cabe no seu mês e peça proposta por escrito, com cuidados para reduzir o risco de cair em boleto falso.
 
-**[QUERO O KIT POR R$ 24,90]** {{LINK_CHECKOUT}}
+**[QUERO O KIT POR R$ 24,90]** (Kiwify / YouTube: https://pay.kiwify.com.br/bO7zGNI · Eduzz / TikTok: https://chk.eduzz.com/Q9N2AEGB01)
 
 ---
 
@@ -71,7 +71,7 @@ Uma planilha de um mês para acompanhar entradas, contas e o que está pago ou p
 
 Pagamento único. Acesso ao guia em PDF, ao simulador e ao bônus.
 
-**[QUERO O KIT POR R$ 24,90]** {{LINK_CHECKOUT}}
+**[QUERO O KIT POR R$ 24,90]** (Kiwify / YouTube: https://pay.kiwify.com.br/bO7zGNI · Eduzz / TikTok: https://chk.eduzz.com/Q9N2AEGB01)
 
 ## Garantia
 
